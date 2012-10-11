@@ -1,0 +1,25 @@
+<p id="notice"><%= notice %></p>
+
+<p>
+  <b>Taken at:</b>
+  <%= @album.taken_at %>
+</p>
+
+<p>
+  <b>Title:</b>
+  <%= @album.title %>
+</p>
+
+<p>
+  <b>Shortdesc:</b>
+  <%= @album.shortdesc %>
+</p>
+
+<p>
+  <b>Longdesc:</b>
+  <%= @album.longdesc %>
+</p>
+
+
+<%= link_to 'Edit', edit_album_path(@album) %> |
+<%= link_to 'Back', albums_path %>

@@ -1,0 +1,13 @@
+# Read about fixtures at http://api.rubyonrails.org/classes/ActiveRecord/Fixtures.html
+
+one:
+  taken_at: 2012-10-10
+  title: MyString
+  shortdesc: MyString
+  longdesc: MyText
+
+two:
+  taken_at: 2012-10-10
+  title: MyString
+  shortdesc: MyString
+  longdesc: MyText
