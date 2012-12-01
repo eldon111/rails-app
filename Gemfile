@@ -17,6 +17,12 @@ gem 'less-rails-bootstrap'
 
 gem 'bootstrap-datepicker-rails'
 
+gem 'jquery-rails'
+
+gem 'jquery-ui-rails'
+
+gem 'jquery-ui-bootstrap-rails'
+
 
 # Gems used only for assets and not required
 # in production environments by default.

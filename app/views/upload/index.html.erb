@@ -1,29 +1,60 @@
+<%= stylesheet_link_tag    "uploads", :media => "all" %>
 <script type="text/javascript">
 $(document).on("focus", "[data-behaviour~='datepicker']", function(e){
 		$(this).datepicker({"format": "yyyy M dd", "weekStart": 1, "autoclose": true});
 });
+$(function() {
+	var f = $('#images');
+	f.change(function() {
+		var fc = $('#filecount');
+		// var name = f.prop("files").item(0).name;
+		var files = f.prop("files");
+		fc.html(files.length + " files selected");
+  	// alert("here is a file name: " + name);
+		//alert('changed!');
+	})
+})
 </script>
 
-<%= form_tag  :action => 'upload_photos' do %>
+<%= form_tag :action => 'upload_photos' do %>
 	
-	<div class="field">
+	<div class="field fileinputs">
 		<%= label_tag :images, "Photos to upload:" %>
-		<%= file_field_tag :images, :multiple => true %>
+		<%= file_field_tag :images, :multiple => true, :class => 'file' %>
+		<div class="fakefile">
+			<span id="filecount" onclick="$('#images').click();">0 files selected</span>
+			<span class="btn" onclick="$('#images').click();">Choose files</span>
+		</div>
 	</div>
 	<div class="field">
-		<%= label_tag :album_id, "Add to album:" %>
+		<%= label_tag :album_id, "Add photos to album:" %>
 		<% albums_array = Album.all.map { |album| [album.title, album.id] } %>
-		<% albums_array.push(["", -1]) #empty option for no album add %>
-		<%= select_tag(:album_id, options_for_select(albums_array)) %>
-		<%= button_tag("New Album") %>
+		<% albums_array.unshift(["", -1]) #empty option for no album add %>
+		<%= select_tag :album_id, options_for_select(albums_array, -1), :style => 'margin:0' %>
+		<a href="#myModal" role="button" class="btn" data-toggle="modal">Create New Album</a>
 	</div>
 	<div class="field">
 		<%= label_tag :photodate, "Date" %>
 		<!--<%= select_date Date.today, :prefix => :photodate %>-->
-		<input name="photodate" type="text" data-behaviour="datepicker" class="datepicker" value="<%=  Date.today.strftime("%Y %b %d") %>" />
+		<input name="photodate" type="text" data-behaviour="datepicker" class="datepicker" value="<%= Date.today.strftime("%Y %b %d") %>" />
 	</div>
 	<div class="actions">
-		<%= submit_tag("Upload Photos") %>
+		<%= button_tag "Upload Photos", :class => 'btn' %>
+	</div>
+
+	<!-- Modal -->
+	<div id="myModal" class="modal hide fade" tabindex="-1" role="dialog" aria-labelledby="myModalLabel" aria-hidden="true">
+		<div class="modal-header">
+			<button type="button" class="close" data-dismiss="modal" aria-hidden="true">×</button>
+			<h3 id="myModalLabel">Modal header</h3>
+		</div>
+		<div class="modal-body">
+			<p>One fine body…</p>
+		</div>
+		<div class="modal-footer">
+			<button class="btn" data-dismiss="modal" aria-hidden="true">Close</button>
+			<button class="btn btn-primary">Save changes</button>
+		</div>
 	</div>
 
 <% end %>

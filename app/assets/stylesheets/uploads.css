@@ -1,0 +1,24 @@
+div.fileinputs {
+	position: relative;
+}
+
+div.fakefile {
+	position: absolute;
+	bottom: 0px;
+	left: 0px;
+	z-index: 2;
+}
+
+input.file {
+	position: relative;
+	width: 0px;
+	text-align: right;
+	-moz-opacity:0 ;
+	filter:alpha(opacity: 0);
+	opacity: 0;
+	z-index: 1;
+}
+
+.field {
+  margin-bottom: 20px;
+}

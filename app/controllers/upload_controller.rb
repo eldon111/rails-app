@@ -5,5 +5,6 @@ class UploadController < ApplicationController
   end
 
   def upload_photos
+  	
   end
 end
