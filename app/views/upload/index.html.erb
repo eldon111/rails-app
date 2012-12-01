@@ -1,0 +1,29 @@
+<script type="text/javascript">
+$(document).on("focus", "[data-behaviour~='datepicker']", function(e){
+		$(this).datepicker({"format": "yyyy M dd", "weekStart": 1, "autoclose": true});
+});
+</script>
+
+<%= form_tag  :action => 'upload_photos' do %>
+	
+	<div class="field">
+		<%= label_tag :images, "Photos to upload:" %>
+		<%= file_field_tag :images, :multiple => true %>
+	</div>
+	<div class="field">
+		<%= label_tag :album_id, "Add to album:" %>
+		<% albums_array = Album.all.map { |album| [album.title, album.id] } %>
+		<% albums_array.push(["", -1]) #empty option for no album add %>
+		<%= select_tag(:album_id, options_for_select(albums_array)) %>
+		<%= button_tag("New Album") %>
+	</div>
+	<div class="field">
+		<%= label_tag :photodate, "Date" %>
+		<!--<%= select_date Date.today, :prefix => :photodate %>-->
+		<input name="photodate" type="text" data-behaviour="datepicker" class="datepicker" value="<%=  Date.today.strftime("%Y %b %d") %>" />
+	</div>
+	<div class="actions">
+		<%= submit_tag("Upload Photos") %>
+	</div>
+
+<% end %>

@@ -10,6 +10,9 @@
 # Ignore the default SQLite database.
 /db/*.sqlite3
 
+# Ignore the photos attached to the db
+/public/system/photos
+
 # Ignore all logfiles and tempfiles.
 /log/*.log
 /tmp

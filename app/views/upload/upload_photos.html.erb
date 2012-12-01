@@ -1,0 +1,6 @@
+upload photos<br />
+<%= Album.find(params[:album_id]).title %><br />
+<%= params[:photodate] %><br />
+<% @date=Date.strptime(params[:photodate], "%Y %b %d") %>
+Date: <%= @date  %><br /><br />
+<%= Date.today %>

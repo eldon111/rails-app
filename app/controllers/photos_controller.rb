@@ -32,17 +32,6 @@ class PhotosController < ApplicationController
     end
   end
 
-  # GET /photos/upload
-  # GET /photos/upload.json
-  def upload
-    # @photo = Photo.new
-
-    # respond_to do |format|
-    #   format.html # new.html.erb
-    #   format.json { render json: @photo }
-    # end
-  end
-
   # GET /photos/1/edit
   def edit
     @photo = Photo.find(params[:id])

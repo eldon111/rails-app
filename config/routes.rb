@@ -1,12 +1,11 @@
 Emathias::Application.routes.draw do
 
-  match '/photos/upload', :controller => 'photos', :action => 'upload'
+  get '/photos/upload', :to => 'upload#index'
+  post '/photos/upload', :to => 'upload#upload_photos'
 
   resources :photoalbums
 
-
   resources :albums
-
 
   resources :photos
 
