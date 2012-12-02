@@ -4,7 +4,7 @@ $(document).on("focus", "[data-behaviour~='datepicker']", function(e){
 		$(this).datepicker({"format": "yyyy M dd", "weekStart": 1, "autoclose": true});
 });
 $(function() {
-	var f = $('#images');
+	var f = $('#images_');
 	f.change(function() {
 		var fc = $('#filecount');
 		// var name = f.prop("files").item(0).name;
@@ -19,23 +19,22 @@ $(function() {
 <%= form_tag :action => 'upload_photos' do %>
 	
 	<div class="field fileinputs">
-		<%= label_tag :images, "Photos to upload:" %>
-		<%= file_field_tag :images, :multiple => true, :class => 'file' %>
+		<%= label_tag "Photos to upload:" %>
+		<%= file_field_tag "images[]", :multiple => true, :class => 'file' %>
 		<div class="fakefile">
-			<span id="filecount" onclick="$('#images').click();">0 files selected</span>
-			<span class="btn" onclick="$('#images').click();">Choose files</span>
+			<span id="filecount" style="color:#999">0 files selected</span>
+			<span class="btn" onclick="$('#images_').click();">Choose files</span>
 		</div>
 	</div>
 	<div class="field">
 		<%= label_tag :album_id, "Add photos to album:" %>
 		<% albums_array = Album.all.map { |album| [album.title, album.id] } %>
-		<% albums_array.unshift(["", -1]) #empty option for no album add %>
+		<% albums_array.unshift(["", -1]) #empty option for no album selection %>
 		<%= select_tag :album_id, options_for_select(albums_array, -1), :style => 'margin:0' %>
 		<a href="#myModal" role="button" class="btn" data-toggle="modal">Create New Album</a>
 	</div>
 	<div class="field">
 		<%= label_tag :photodate, "Date" %>
-		<!--<%= select_date Date.today, :prefix => :photodate %>-->
 		<input name="photodate" type="text" data-behaviour="datepicker" class="datepicker" value="<%= Date.today.strftime("%Y %b %d") %>" />
 	</div>
 	<div class="actions">
