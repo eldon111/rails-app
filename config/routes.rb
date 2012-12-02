@@ -1,7 +1,9 @@
 Emathias::Application.routes.draw do
 
-  get '/photos/upload', :to => 'upload#index'
+  get '/photos/upload', :to => 'upload#index', :as => :images
   post '/photos/upload', :to => 'upload#upload_photos'
+  get '/photos/upload/show', :to => 'upload#show'
+  get '/photos/upload/clear', :to => 'upload#clear'
 
   resources :photoalbums
 

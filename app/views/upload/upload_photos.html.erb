@@ -10,12 +10,5 @@ upload photos<br />
 <% @date=Date.strptime(params[:photodate], "%Y %b %d") %>
 Date: <%= @date  %><br /><br />
 
-<%= params[:images][0] %>
-
-<% post = Image.save(params[:images][0]) %>
-
-<%	photo = Photo.new
-	params[:images].each do |image|
-		#photo.image=image
-  		photo.save
-	end %>
+<%= params[:image][:asset][0] %><br /><br />
+<%= @image.asset %>
