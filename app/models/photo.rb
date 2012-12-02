@@ -5,6 +5,8 @@ class Photo < ActiveRecord::Base
   		:medium => "600x400>",
   		:small => "240x160",
   		:thumb => "120x80" }
+
+  validates :image_file_name, :uniqueness => true
   has_many :photoalbums
   has_many :albums, :through => :photoalbums
 end

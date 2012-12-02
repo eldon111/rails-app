@@ -8,6 +8,8 @@ class CreatePhotos < ActiveRecord::Migration
 
       t.timestamps
     end
+
+    add_index :photos, :image_file_name, :unique => true
   end
 
   def self.up

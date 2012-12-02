@@ -46,9 +46,11 @@ class AlbumsController < ApplicationController
       if @album.save
         format.html { redirect_to @album, notice: 'Album was successfully created.' }
         format.json { render json: @album, status: :created, location: @album }
+        format.js
       else
         format.html { render action: "new" }
         format.json { render json: @album.errors, status: :unprocessable_entity }
+        format.js
       end
     end
   end

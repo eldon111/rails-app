@@ -15,6 +15,11 @@
   <%= @photo.taken_at %>
 </p>
 
+<p>
+  <b>Filename:</b>
+  <%= @photo.image_file_name %>
+</p>
+
 <div>
 	<%= image_tag @photo.image.url %>
 	<%= image_tag @photo.image.url(:medium) %>

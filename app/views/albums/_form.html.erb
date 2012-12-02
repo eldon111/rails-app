@@ -1,4 +1,10 @@
-<%= form_for(@album) do |f| %>
+<script type="text/javascript">
+$(document).on("focus", "[data-behaviour~='datepicker']", function(e){
+    $(this).datepicker({"format": "yyyy M dd", "weekStart": 1, "autoclose": true});
+});
+</script>
+
+<%= form_for(@album, :remote => true) do |f| %>
   <% if @album.errors.any? %>
     <div id="error_explanation">
       <h2><%= pluralize(@album.errors.count, "error") %> prohibited this album from being saved:</h2>
@@ -12,22 +18,23 @@
   <% end %>
 
   <div class="field">
-    <%= f.label :taken_at %><br />
-    <%= f.date_select :taken_at %>
+    <%= f.label :taken_at, "Date" %>
+    <input name="taken_at" type="text" data-behaviour="datepicker" class="datepicker"
+        value="<%= Date.today.strftime("%Y %b %d") %>" />
   </div>
   <div class="field">
-    <%= f.label :title %><br />
+    <%= f.label :title %>
     <%= f.text_field :title %>
   </div>
   <div class="field">
-    <%= f.label :shortdesc %><br />
+    <%= f.label :shortdesc %>
     <%= f.text_field :shortdesc %>
   </div>
   <div class="field">
-    <%= f.label :longdesc %><br />
-    <%= f.text_area :longdesc %>
+    <%= f.label :longdesc %>
+    <%= f.text_area :longdesc, :rows => '3' %>
   </div>
   <div class="actions">
-    <%= f.submit %>
+    <%= f.submit :class => 'btn' %>
   </div>
 <% end %>

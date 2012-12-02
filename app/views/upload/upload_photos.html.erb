@@ -1,16 +1,25 @@
-upload photos<br />
+Uploaded Photos
 <%  if (params[:album_id] != '-1')
-		@album=Album.find(params[:album_id])
-	end %>
+		@album=Album.find(params[:album_id]) %>
+	<% if (@album) %>
+		<%= " into Album: " %>
+		<%= @album.title %>
+	<% end %>
+<% end %>
+<br />
 
-<%= if (@album) then @album.title end %><br />
+Photo Date:  
+<%= params[:photodate] %>
+<br /><br />
 
-<%= params[:photodate] %><br />
-
-<% @date=Date.strptime(params[:photodate], "%Y %b %d") %>
-Date: <%= @date  %><br /><br />
-
-<%= params[:image][:asset][0] %><br /><br />
-<%=
-@photo.image
-%>
+<% params[:image][:asset].each do |asset| %>
+	<% chars = /[&$+,\/:;=?@<>\[\]\{\}\|\\\^~%# ]/ %>
+	<% @p = Photo.where("image_file_name = ?",
+			asset.original_filename.gsub(chars, "_")) %>
+	<% if @p[0] %>
+		<%=	image_tag @p[0].image.url(:thumb) %>
+		<%= asset.original_filename %>
+	<% else %>
+	<% end %>
+	<br />
+<% end %>

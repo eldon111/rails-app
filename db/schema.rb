@@ -51,4 +51,6 @@ ActiveRecord::Schema.define(:version => 20121202052507) do
     t.datetime "updated_at",         :null => false
   end
 
+  add_index "photos", ["image_file_name"], :name => "index_photos_on_image_file_name", :unique => true
+
 end
