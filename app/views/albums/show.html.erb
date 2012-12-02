@@ -20,6 +20,11 @@
   <%= @album.longdesc %>
 </p>
 
+<% @album.photos.each  do |photo| %>
+<div>
+	<%= image_tag photo.image.url(:thumb) %>
+</div>
+<% end %>
 
 <%= link_to 'Edit', edit_album_path(@album) %> |
 <%= link_to 'Back', albums_path %>

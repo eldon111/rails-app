@@ -5,6 +5,6 @@ class Photo < ActiveRecord::Base
   		:medium => "600x400>",
   		:small => "240x160",
   		:thumb => "120x80" }
-  belongs_to :photoalbum
-  has_many :albums, :through => :photoalbum
+  has_many :photoalbums
+  has_many :albums, :through => :photoalbums
 end

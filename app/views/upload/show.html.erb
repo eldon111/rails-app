@@ -1,10 +1,10 @@
 <p id="notice"><%= notice %></p>
 
-<% @images.each do |image| %>
+<% @photos.each do |photo| %>
 	<div>
-		<%= image_tag image.asset.url %>
-		<%= image_tag image.asset.url(:medium) %>
-		<%= image_tag image.asset.url(:small) %>
-		<%= image_tag image.asset.url(:thumb) %>
+		<%= image_tag photo.image.url %>
+		<%= image_tag photo.image.url(:medium) %>
+		<%= image_tag photo.image.url(:small) %>
+		<%= image_tag photo.image.url(:thumb) %>
 	</div>
 <% end %>

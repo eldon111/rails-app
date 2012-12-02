@@ -10,18 +10,28 @@ class UploadController < ApplicationController
   end
 
   def upload_photos
-  	@image = Image.new #(:asset => params[:image][:asset][0])
-  	@image.asset = params[:image][:asset][0]
-  	@image.save
+  	params[:image][:asset].each do |asset|
+  		@photo = Photo.new
+  		@photo.image = asset
+  		@photo.save
+
+  		if (params[:album_id] != '-1')
+			album = Album.find(params[:album_id])
+			pa = Photoalbum.new
+			pa.photo_id = @photo.id
+			pa.album_id = album.id
+			pa.save
+		end
+  	end
   end
 
   def show
-    @images = Image.all
+    @photos = Photo.all
   end
 
   def clear
-  	@images = Image.all
-  	@images.each do |image|
+  	@photos = Photo.all
+  	@photos.each do |image|
   		image.delete
   	end
   end
