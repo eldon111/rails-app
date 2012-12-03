@@ -41,6 +41,7 @@ class PhotosController < ApplicationController
   # POST /photos.json
   def create
     @photo = Photo.new(params[:photo])
+    @photo.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
 
     respond_to do |format|
       if @photo.save
@@ -57,6 +58,7 @@ class PhotosController < ApplicationController
   # PUT /photos/1.json
   def update
     @photo = Photo.find(params[:id])
+    @photo.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
 
     respond_to do |format|
       if @photo.update_attributes(params[:photo])

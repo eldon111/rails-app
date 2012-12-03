@@ -5,6 +5,8 @@ Emathias::Application.routes.draw do
   get '/photos/upload/show', :to => 'upload#show'
   get '/photos/upload/clear', :to => 'upload#clear'
 
+  get '/about', :to => 'pages#about'
+
   resources :photoalbums
 
   resources :albums
@@ -60,7 +62,7 @@ Emathias::Application.routes.draw do
 
   # You can have the root of your site routed with "root"
   # just remember to delete public/index.html.
-  root :to => 'photos#index'
+  root :to => 'pages#index'
 
   # See how all your routes lay out with "rake routes"
 

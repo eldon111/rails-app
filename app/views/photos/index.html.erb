@@ -1,28 +1,68 @@
-<h1>Listing photos</h1>
+<%= javascript_include_tag "photos" %>
+<%= stylesheet_link_tag "photos" %>
 
-<table>
-  <tr>
-    <th>Shortdesc</th>
-    <th>Longdesc</th>
-    <th>Taken at</th>
-    <th></th>
-    <th></th>
-    <th></th>
-  </tr>
+<div class="row">
+	<div class="span2">
+		<%= link_to 'Upload Photo', new_photo_path, :class => 'btn' %>
+	</div>
+</div>
+<div class="row">
+	<div class="span2">
+		<%= link_to 'Batch Upload', '/photos/upload', :class => 'btn' %>
+	</div>
+</div>
 
-<% @photos.each do |photo| %>
-  <tr>
-    <td><%= photo.shortdesc %></td>
-    <td><%= photo.longdesc %></td>
-    <td><%= photo.taken_at %></td>
-    <td><%= image_tag photo.image.url(:thumb) %></td>
-    <td><%= link_to 'Show', photo %></td>
-    <td><%= link_to 'Edit', edit_photo_path(photo) %></td>
-    <td><%= link_to 'Destroy', photo, method: :delete, data: { confirm: 'Are you sure?' } %></td>
-  </tr>
-<% end %>
-</table>
+<div class="row">
+	<div class="span12">
+		<h1>Listing photos</h1>
+		<div class="row">
+			<div class="span2">
+				<b>Image</b>
+			</div>
+			<div class="span2">
+				<b>Taken at</b>
+			</div>
+			<div class="span2">
+				<b>Shortdesc</b>
+			</div>
+			<div class="span3">
+				<b>Longdesc</b>
+			</div>
+			<div class="span1">
+			</div>
+			<div class="span1">
+			</div>
+			<div class="span1">
+			</div>
+		</div>
 
-<br />
+		<% @photos.each do |photo| %>
+			<div class="row">
+				<div class="span2">
+					<%= image_tag photo.image.url(:thumb) %>
+				</div>
+				<div class="span2">
+					<%= photo.taken_at %>
+				</div>
+				<div class="span2">
+					<%= photo.shortdesc %>
+				</div>
+				<div class="span3" style="word-wrap:break-word;">
+					<span><%= photo.longdesc %></span>
+				</div>
+				<div class="span1">
+					<%= link_to 'Show', photo, :class => 'btn' %>
+				</div>
+				<div class="span1">
+					<%= link_to 'Edit', edit_photo_path(photo), :class => 'btn' %>
+				</div>
+				<div class="span1">
+					<%= link_to 'Delete', photo, method: :delete, data: { confirm: 'Are you sure?' },
+							:class => 'btn' %>
+				</div>
+			</div>
+		<% end %>
+	</div>
+</div>
 
-<%= link_to 'New Photo', new_photo_path %>
+

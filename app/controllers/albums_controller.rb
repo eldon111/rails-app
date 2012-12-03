@@ -41,6 +41,7 @@ class AlbumsController < ApplicationController
   # POST /albums.json
   def create
     @album = Album.new(params[:album])
+    @album.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
 
     respond_to do |format|
       if @album.save
@@ -59,6 +60,7 @@ class AlbumsController < ApplicationController
   # PUT /albums/1.json
   def update
     @album = Album.find(params[:id])
+    @album.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
 
     respond_to do |format|
       if @album.update_attributes(params[:album])

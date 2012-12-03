@@ -9,24 +9,23 @@
 <body>
 
 <div class="container">
+
 	<div class="row">
 		<div class="span12">
 			<div class="navbar">
 				<div class="navbar-inner">
 					<!-- <a class="brand" href="#">Title</a> -->
-					<ul class="nav nav-pills">
-						<li class="active"><a href="#">Home</a></li>
-						<li><a href="#">About</a></li>
-						<li><a href="#">Photos</a></li>
+					<ul class="nav">
+						<li id="navhome"><a href="/">Home</a></li>
+						<li id="navabout"><a href="/about">About</a></li>
+						<li id="navphotos"><a href="/photos">Photos</a></li>
 					</ul>
 				</div>
 			</div>
 		</div>
 	</div>
 
-	<div class="row">
-		<%= yield %>
-	</div>
+	<%= yield %>
 
 </div>
 

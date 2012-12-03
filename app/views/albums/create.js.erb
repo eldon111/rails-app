@@ -4,12 +4,12 @@
 //set select tag value to new option
 
 <% if @album.save %>
-$('#album_error').attr('style', 'display: none');
-$('option[selected="selected"]').removeAttr('selected')
-$('#album_id').append('<%= options_for_select([[@album.title, @album.id]], @album.id) %>');
-$('#new_album')[0].reset();
+	$('#album_error').attr('style', 'display: none');
+	$('option[selected="selected"]').removeAttr('selected')
+	$('#album_id').append('<%= options_for_select([[@album.title, @album.id]], @album.id) %>');
+	$('#new_album')[0].reset();
 <% else %>
-$('#album_error').html('Error creating album: ' + <%= @album.title %>);
-$('#album_error').attr('style', 'display: inline');
+	$('#album_error').html('Error creating album: ' + <%= @album.title %>);
+	$('#album_error').attr('style', 'display: inline');
 <% end %>
 $('.close').click();
