@@ -13,6 +13,8 @@ gem 'paperclip-storage-ftp'
 
 gem 'rmagick'
 
+gem 'net-sftp'
+
 #gem 'therubyracer'
 
 gem 'less-rails'
