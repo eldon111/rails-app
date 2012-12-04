@@ -1,4 +1,5 @@
 class UploadController < ApplicationController
+
   # GET /photos/upload
   def index
     @image = Image.new
