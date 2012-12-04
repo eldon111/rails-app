@@ -11,6 +11,8 @@ gem 'paperclip'
 
 gem 'paperclip-storage-ftp'
 
+gem 'rmagick'
+
 #gem 'therubyracer'
 
 gem 'less-rails'
