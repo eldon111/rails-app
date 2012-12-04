@@ -16,7 +16,8 @@ class Photo < ActiveRecord::Base
       :user     => "paperclip@emathias.com",
       :password => "Moron8!09",
       :port     => 21, # optional
-     }]
+     }],
+     :ftp_passive_mode => true
 
   validates :image_file_name, :uniqueness => true
   has_many :photoalbums
