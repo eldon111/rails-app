@@ -1,67 +1,50 @@
-<%= stylesheet_link_tag "photos" %>
-
 <div class="row">
 	<div class="span2">
 		<%= link_to 'Upload Photo', new_photo_path, :class => 'btn' %>
 	</div>
-</div>
-<div class="row">
 	<div class="span2">
 		<%= link_to 'Batch Upload', '/photos/upload', :class => 'btn' %>
 	</div>
 </div>
 
-<div class="row">
-	<div class="span12">
-		<h1>Listing photos</h1>
-		<div class="row">
-			<div class="span2">
-				<b>Image</b>
-			</div>
-			<div class="span2">
-				<b>Taken at</b>
-			</div>
-			<div class="span2">
-				<b>Shortdesc</b>
-			</div>
-			<div class="span3">
-				<b>Longdesc</b>
-			</div>
-			<div class="span1">
-			</div>
-			<div class="span1">
-			</div>
-			<div class="span1">
-			</div>
-		</div>
+<h1>Listing photos</h1>
 
+<table class="table table-striped">
+
+	<thead>
+		<tr>
+			<th>Image</th>
+			<th>Taken at</th>
+			<th>Shortdesc</th>
+			<th>Longdesc</th>
+			<th></th>
+		</tr>
+	</thead>
+
+	<tbody>
 		<% @photos.each do |photo| %>
-			<div class="row">
-				<div class="span2">
+			<tr>
+				<td>
 					<%= image_tag photo.image.url(:thumb) %>
-				</div>
-				<div class="span2">
+				</td>
+				<td style="white-space:nowrap">
 					<%= photo.taken_at %>
-				</div>
-				<div class="span2">
+				</td>
+				<td>
 					<%= photo.shortdesc %>
-				</div>
-				<div class="span3" style="word-wrap:break-word;">
-					<span><%= photo.longdesc %></span>
-				</div>
-				<div class="span1">
-					<%= link_to 'Show', photo, :class => 'btn' %>
-				</div>
-				<div class="span1">
-					<%= link_to 'Edit', edit_photo_path(photo), :class => 'btn' %>
-				</div>
-				<div class="span1">
-					<%= link_to 'Delete', photo, method: :delete, data: { confirm: 'Are you sure?' },
-							:class => 'btn' %>
-				</div>
-			</div>
+				</td>
+				<td>
+					<%= photo.longdesc %>
+				</td>
+				<td>
+					<div class="btn-group">
+						<%= link_to 'Show', photo, :class => 'btn' %>
+						<%= link_to 'Edit', edit_photo_path(photo), :class => 'btn' %>
+						<%= link_to 'Delete', photo, method: :delete, data: { confirm: 'Are you sure?' },
+								:class => 'btn' %>
+					</div>
+				</td>
+			</tr>
 		<% end %>
-	</div>
-</div>
-
-
+	</tbody>
+</table>

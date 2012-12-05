@@ -31,8 +31,10 @@ $(function() {
 		<%= f.label :album_id, "Add photos to album:" %>
 		<% albums_array = Album.all.map { |album| [album.title, album.id] } %>
 		<% albums_array.unshift(["", -1]) #empty option for no album selection %>
-		<%= select_tag :album_id, options_for_select(albums_array, -1), :style => 'margin:0' %>
-		<a href="#myModal" role="button" class="btn" data-toggle="modal">Create New Album</a>
+		<div class="input-append">
+			<%= select_tag :album_id, options_for_select(albums_array, -1), :style => 'margin:0' %>
+			<a href="#myModal" role="button" class="btn" data-toggle="modal">Create New Album...</a>
+		</div>
 		<span id="album_error" style="display:none" class="alert alert-error"></span>
 	</div>
 	<div class="field">

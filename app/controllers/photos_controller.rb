@@ -41,18 +41,28 @@ class PhotosController < ApplicationController
   # POST /photos
   # POST /photos.json
   def create
-    @photo = Photo.new(params[:photo])
-    @photo.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
+    chars = /[&$+,\/:;=?@<>\[\]\{\}\|\\\^~%# ]/
 
-    respond_to do |format|
-      if @photo.save
-        format.html { redirect_to @photo, notice: 'Photo was successfully created.' }
-        format.json { render json: @photo, status: :created, location: @photo }
-      else
-        format.html { render action: "new" }
-        format.json { render json: @photo.errors, status: :unprocessable_entity }
-      end
+    @photo = Photo.where("image_file_name = ?",
+          params[:photo][:image].original_filename.gsub(chars, "_")).first()
+
+    if (!@photo)
+      @photo = Photo.new(params[:photo])
+      @photo.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
+      @photo.save
     end
+    
+    redirect_to photos_url
+
+    # respond_to do |format|
+    #   if @photo.save
+    #     format.html { redirect_to @photo, notice: 'Photo was successfully created.' }
+    #     format.json { render json: @photo, status: :created, location: @photo }
+    #   else
+    #     format.html { render action: "new" }
+    #     format.json { render json: @photo.errors, status: :unprocessable_entity }
+    #   end
+    # end
   end
 
   # PUT /photos/1

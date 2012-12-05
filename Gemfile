@@ -21,11 +21,11 @@ gem 'aws-sdk'
 
 gem 'net-sftp'
 
-#gem 'therubyracer'
+# gem 'therubyracer'
 
-gem 'less-rails'
+# gem 'less-rails'
 
-gem 'less-rails-bootstrap'
+# gem 'less-rails-bootstrap'
 
 gem 'bootstrap-datepicker-rails'
 

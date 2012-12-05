@@ -1,61 +1,44 @@
 <%= stylesheet_link_tag "photos" %>
-<div class="row">
-  <div class="span12">
-    <h1>Listing albums</h1>
-    <div class="row">
-      <div class="span2">
-        <b>Title</b>
-      </div>
-      <div class="span2">
-        <b>Taken at</b>
-      </div>
-      <div class="span2">
-        <b>Shortdesc</b>
-      </div>
-      <div class="span3">
-        <b>Longdesc</b>
-      </div>
-      <div class="span1">
-      </div>
-      <div class="span1">
-      </div>
-      <div class="span1">
-      </div>
-    </div>
 
-    <% @albums.each do |album| %>
-      <div class="row">
-        <div class="span2">
-          <%= album.title %>
-        </div>
-        <div class="span2">
-          <%= album.taken_at %>
-        </div>
-        <div class="span2">
-          <%= album.shortdesc %>
-        </div>
-        <div class="span3" style="word-wrap:break-word;">
-          <%= album.longdesc %>
-        </div>
-        <div class="span1">
-          <%= link_to 'Show', album, :class => 'btn' %>
-        </div>
-        <div class="span1">
-          <%= link_to 'Edit', edit_album_path(album), :class => 'btn' %>
-        </div>
-        <div class="span1">
-          <%= link_to 'Destroy', album, method: :delete, data: { confirm: 'Are you sure?' },
-              :class => 'btn' %>
-        </div>
-      </div>
-    <% end %>
-  </div>
-</div>
+<h1>Listing albums</h1>
 
-<br />
+<table class="table table-striped">
+	<thead>
+		<tr>
+			<th>Title</th>
+			<th>Taken at</th>
+			<th>Shortdesc</th>
+			<th>Longdesc</th>
+			<th></th>
+		</tr>
+	</thead>
 
-<div class="row">
-  <div class="span2">
-    <%= link_to 'New Album', new_album_path, :class => 'btn' %>
-  </div>
-</div>
+	<tbody>
+		<% @albums.each do |album| %>
+			<tr>
+				<td style="white-space:nowrap">
+					<%= album.title %>
+				</td>
+				<td style="white-space:nowrap">
+					<%= album.taken_at %>
+				</td>
+				<td>
+					<%= album.shortdesc %>
+				</td>
+				<td>
+					<span style="word-wrap:break-word;"><%= album.longdesc %></span>
+				</td>
+				<td>
+					<div class="btn-group">
+						<%= link_to 'Show', album, :class => 'btn' %>
+						<%= link_to 'Edit', edit_album_path(album), :class => 'btn' %>
+						<%= link_to 'Destroy', album, method: :delete, data: { confirm: 'Are you sure?' },
+								:class => 'btn' %>
+					</div>
+				</td>
+			</tr>
+		<% end %>
+	</tbody>
+</table>
+
+<%= link_to 'New Album', new_album_path, :class => 'btn' %>
