@@ -15,7 +15,7 @@ gem 'paperclip'
 
 gem 'paperclip-storage-ftp'
 
-gem 'rmagick'
+# gem 'rmagick'
 
 gem 'aws-sdk'
 

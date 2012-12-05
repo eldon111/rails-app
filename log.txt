@@ -1,0 +1,1001 @@
+2012-12-04T15:30:29+00:00 app[web.1]: Processing by PagesController#index as HTML
+2012-12-04T15:30:29+00:00 app[web.1]:   Rendered pages/index.html.erb within layouts/application (0.1ms)
+2012-12-04T15:30:29+00:00 app[web.1]: Completed 200 OK in 11ms (Views: 10.2ms | ActiveRecord: 0.0ms)
+2012-12-04T15:30:30+00:00 heroku[router]: at=info method=GET path=/assets/application-33323dafbbdf7842324c6cceb2cc2ee3.js host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=13ms status=200 bytes=142658
+2012-12-04T15:30:31+00:00 heroku[router]: at=info method=GET path=/favicon.ico host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=5ms status=200 bytes=0
+2012-12-04T15:30:34+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-04 15:30:34 +0000
+2012-12-04T15:30:34+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-04T15:30:34+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (69.4ms)
+2012-12-04T15:30:34+00:00 app[web.1]: Completed 200 OK in 74ms (Views: 70.9ms | ActiveRecord: 2.2ms)
+2012-12-04T15:30:36+00:00 app[web.1]: Started GET "/photos/upload" for 163.231.6.67 at 2012-12-04 15:30:36 +0000
+2012-12-04T15:30:36+00:00 app[web.1]: Processing by UploadController#index as HTML
+2012-12-04T15:30:36+00:00 app[web.1]:   Rendered upload/index.html.erb within layouts/application (13.3ms)
+2012-12-04T15:30:36+00:00 app[web.1]:   Rendered albums/_form.html.erb (2.3ms)
+2012-12-04T15:30:36+00:00 app[web.1]: Completed 200 OK in 19ms (Views: 12.4ms | ActiveRecord: 6.6ms)
+2012-12-04T15:30:36+00:00 heroku[router]: at=info method=GET path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=36ms status=200 bytes=5218
+2012-12-04T15:30:53+00:00 app[web.1]: Started POST "/albums" for 163.231.6.67 at 2012-12-04 15:30:53 +0000
+2012-12-04T15:30:53+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"mehMtLYU4W9cTeA+tPXDBSGO0tFpYoXzTDu/nx6KOE0=", "taken_at"=>"2012 Dec 04", "album"=>{"title"=>"bacgrounds", "shortdesc"=>"", "longdesc"=>""}, "commit"=>"Create Album"}
+2012-12-04T15:30:53+00:00 app[web.1]: Processing by AlbumsController#create as JS
+2012-12-04T15:30:53+00:00 app[web.1]:   Rendered albums/create.js.erb (15.9ms)
+2012-12-04T15:30:53+00:00 app[web.1]: Completed 200 OK in 40ms (Views: 8.6ms | ActiveRecord: 21.3ms)
+2012-12-04T15:30:53+00:00 heroku[router]: at=info method=POST path=/albums host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=69ms status=200 bytes=353
+2012-12-04T15:31:11+00:00 app[web.1]: ltipart20121204-2-hg9vrk>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1888 @original_filename="Builders_league_united.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Builders_league_united.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-15tfgad>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa17e8 @original_filename="EngineerBluprints.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"EngineerBluprints.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-100i8t>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1770 @original_filename="HeavyTaunt.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"HeavyTaunt.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-vnnsob>>, #<ActionDispatch::Http::UploadedFile:0x00000
+2012-12-04T15:31:11+00:00 app[web.1]: 005fa16a8 @original_filename="Kawasaki_Z1000_2010_27_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_27_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-vrlknm>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1630 @original_filename="Kawasaki_Z1000_2010_28_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_28_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-1b0ybve>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1590 @original_filename="Kawasaki_Z1000_2010_32_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_32_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-14ctfk2>>, #<ActionDispatch::Htt
+2012-12-04T15:31:11+00:00 app[web.1]: ename=\"Toyota_Scion_FR-S_2013_13_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-15ut1xg>>]}, "album_id"=>"3", "photodate"=>"2012 Dec 04", "button"=>""}
+2012-12-04T15:31:11+00:00 app[web.1]: Started POST "/photos/upload" for 163.231.6.67 at 2012-12-04 15:31:11 +0000
+2012-12-04T15:31:11+00:00 app[web.1]: Processing by UploadController#upload_photos as HTML
+2012-12-04T15:31:11+00:00 app[web.1]: rt20121204-2-kijewc>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1248 @original_filename="Kawasaki_Z1000_2010_45_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_45_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-b7w1rc>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa11d0 @original_filename="monkeynautics_wallpaper.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"monkeynautics_wallpaper.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-z5v2uj>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1158 @original_filename="Reliable_excavation_demolition.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Reliable_excavation_demolition.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipar
+2012-12-04T15:31:11+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"mehMtLYU4W9cTeA+tPXDBSGO0tFpYoXzTDu/nx6KOE0=", "image"=>{"asset"=>[#<ActionDispatch::Http::UploadedFile:0x00000005fa1a18 @original_filename="1680x1050_medic.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"1680x1050_medic.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-lnjcp3>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa19a0 @original_filename="1920x1080_2fix.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"1920x1080_2fix.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-1sm69ry>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1900 @original_filename="Black_team.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Black_team.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMu
+2012-12-04T15:31:11+00:00 app[web.1]: , #<ActionDispatch::Http::UploadedFile:0x00000005fa13b0 @original_filename="Kawasaki_Z1000_2010_36_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_36_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-84t04s>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1338 @original_filename="Kawasaki_Z1000_2010_40_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_40_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-cq27bu>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa12c0 @original_filename="Kawasaki_Z1000_2010_41_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_41_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipa
+2012-12-04T15:31:11+00:00 app[web.1]: kMultipart20121204-2-1m1cxje>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0f00 @original_filename="Toyota_GT_86_2013_05_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_05_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-5uo8ew>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0e88 @original_filename="Toyota_GT_86_2013_07_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_07_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-t9tpx6>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0e10 @original_filename="Toyota_GT_86_2013_10_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_10_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<Fil
+2012-12-04T15:31:11+00:00 app[web.1]: p::UploadedFile:0x00000005fa1518 @original_filename="Kawasaki_Z1000_2010_33_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_33_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-1hyszso>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa14a0 @original_filename="Kawasaki_Z1000_2010_34_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_34_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-7jup2j>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa1428 @original_filename="Kawasaki_Z1000_2010_35_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_35_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-1xd23zq>>
+2012-12-04T15:31:11+00:00 app[web.1]: 600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-tckggf>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0a00 @original_filename="Toyota_Scion_FR-S_2013_07_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_07_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-1obaho6>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0848 @original_filename="Toyota_Scion_FR-S_2013_12_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_12_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-wbn6tn>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa07d0 @original_filename="Toyota_Scion_FR-S_2013_13_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; fil
+2012-12-04T15:31:11+00:00 app[web.1]: e:/tmp/RackMultipart20121204-2-zd179z>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0d98 @original_filename="Toyota_GT_86_2013_11_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_11_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-8clpmi>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0cf8 @original_filename="Toyota_GT_86_2013_12_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_12_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-1wq75ol>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0c80 @original_filename="Toyota_Scion_FR-S_2013_03_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_03_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r
+2012-12-04T15:31:11+00:00 app[web.1]: t20121204-2-q57nat>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa10e0 @original_filename="Toyota_GT_86_2013_01_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_01_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-yzm3d6>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0ff0 @original_filename="Toyota_GT_86_2013_03_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_03_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-quxtvn>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0f78 @original_filename="Toyota_GT_86_2013_04_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_04_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/Rac
+2012-12-04T15:31:11+00:00 app[web.1]: \n", @tempfile=#<File:/tmp/RackMultipart20121204-2-9dpaq0>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0b90 @original_filename="Toyota_Scion_FR-S_2013_04_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_04_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-y1l7oa>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0b18 @original_filename="Toyota_Scion_FR-S_2013_05_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_05_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121204-2-ze3w4a>>, #<ActionDispatch::Http::UploadedFile:0x00000005fa0a78 @original_filename="Toyota_Scion_FR-S_2013_06_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_06_2560x1
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: convert '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]' -auto-orient -resize "600x400>" '/tmp/1680x1050_medic20121204-2-8ynyfb20121204-2-13ao3q9'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: file -b --mime '/tmp/1680x1050_medic20121204-2-8ynyfb20121204-2-13ao3q9'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:12+00:00 app[web.1]: Command :: convert '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]' -auto-orient -resize "240x160" '/tmp/1680x1050_medic20121204-2-8ynyfb20121204-2-qwrlff'
+2012-12-04T15:31:12+00:00 app[web.1]: Command :: file -b --mime '/tmp/1680x1050_medic20121204-2-8ynyfb20121204-2-qwrlff'
+2012-12-04T15:31:12+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]'
+2012-12-04T15:31:12+00:00 app[web.1]: Command :: convert '/tmp/1680x1050_medic20121204-2-8ynyfb.jpg[0]' -auto-orient -resize "120x80" '/tmp/1680x1050_medic20121204-2-8ynyfb20121204-2-1nyug96'
+2012-12-04T15:31:13+00:00 app[web.1]: Command :: file -b --mime '/tmp/1680x1050_medic20121204-2-8ynyfb20121204-2-1nyug96'
+2012-12-04T15:31:13+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:13+00:00 app[web.1]: [paperclip] saving images/20/original/1680x1050_medic.jpg
+2012-12-04T15:31:13+00:00 app[web.1]: [paperclip] saving images/20/medium/1680x1050_medic.jpg
+2012-12-04T15:31:13+00:00 app[web.1]: [paperclip] saving images/20/small/1680x1050_medic.jpg
+2012-12-04T15:31:13+00:00 app[web.1]: [paperclip] saving images/20/thumb/1680x1050_medic.jpg
+2012-12-04T15:31:13+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:13+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:13+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:14+00:00 app[web.1]: Command :: convert '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]' -auto-orient -resize "600x400>" '/tmp/1920x1080_2fix20121204-2-8mkran20121204-2-155ullh'
+2012-12-04T15:31:14+00:00 app[web.1]: Command :: file -b --mime '/tmp/1920x1080_2fix20121204-2-8mkran20121204-2-155ullh'
+2012-12-04T15:31:14+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:14+00:00 app[web.1]: Command :: convert '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]' -auto-orient -resize "240x160" '/tmp/1920x1080_2fix20121204-2-8mkran20121204-2-1qcu7cf'
+2012-12-04T15:31:15+00:00 app[web.1]: Command :: file -b --mime '/tmp/1920x1080_2fix20121204-2-8mkran20121204-2-1qcu7cf'
+2012-12-04T15:31:15+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:15+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:15+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]'
+2012-12-04T15:31:15+00:00 app[web.1]: Command :: convert '/tmp/1920x1080_2fix20121204-2-8mkran.jpg[0]' -auto-orient -resize "120x80" '/tmp/1920x1080_2fix20121204-2-8mkran20121204-2-n50ofq'
+2012-12-04T15:31:15+00:00 app[web.1]: Command :: file -b --mime '/tmp/1920x1080_2fix20121204-2-8mkran20121204-2-n50ofq'
+2012-12-04T15:31:15+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:15+00:00 app[web.1]: [paperclip] saving images/21/original/1920x1080_2fix.jpg
+2012-12-04T15:31:16+00:00 app[web.1]: [paperclip] saving images/21/medium/1920x1080_2fix.jpg
+2012-12-04T15:31:16+00:00 app[web.1]: [paperclip] saving images/21/small/1920x1080_2fix.jpg
+2012-12-04T15:31:16+00:00 app[web.1]: [paperclip] saving images/21/thumb/1920x1080_2fix.jpg
+2012-12-04T15:31:16+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:16+00:00 app[web.1]: Command :: convert '/tmp/Black_team20121204-2-czwu8x.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Black_team20121204-2-czwu8x20121204-2-pze6lo'
+2012-12-04T15:31:16+00:00 app[web.1]: Command :: file -b --mime '/tmp/Black_team20121204-2-czwu8x20121204-2-pze6lo'
+2012-12-04T15:31:16+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: convert '/tmp/Black_team20121204-2-czwu8x.jpg[0]' -auto-orient -resize "240x160" '/tmp/Black_team20121204-2-czwu8x20121204-2-39i4qk'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: file -b --mime '/tmp/Black_team20121204-2-czwu8x20121204-2-39i4qk'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121204-2-czwu8x.jpg[0]'
+2012-12-04T15:31:17+00:00 app[web.1]: Command :: convert '/tmp/Black_team20121204-2-czwu8x.jpg[0]' -auto-orient -resize "120x80" '/tmp/Black_team20121204-2-czwu8x20121204-2-883s9n'
+2012-12-04T15:31:18+00:00 app[web.1]: Command :: file -b --mime '/tmp/Black_team20121204-2-czwu8x20121204-2-883s9n'
+2012-12-04T15:31:18+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:18+00:00 app[web.1]: [paperclip] saving images/22/original/Black_team.jpg
+2012-12-04T15:31:18+00:00 app[web.1]: [paperclip] saving images/22/medium/Black_team.jpg
+2012-12-04T15:31:18+00:00 app[web.1]: [paperclip] saving images/22/small/Black_team.jpg
+2012-12-04T15:31:18+00:00 app[web.1]: [paperclip] saving images/22/thumb/Black_team.jpg
+2012-12-04T15:31:18+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:18+00:00 app[web.1]: Command :: convert '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Builders_league_united20121204-2-30u6yu20121204-2-15dsky1'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: file -b --mime '/tmp/Builders_league_united20121204-2-30u6yu20121204-2-15dsky1'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: convert '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]' -auto-orient -resize "240x160" '/tmp/Builders_league_united20121204-2-30u6yu20121204-2-az69l0'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: file -b --mime '/tmp/Builders_league_united20121204-2-30u6yu20121204-2-az69l0'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]'
+2012-12-04T15:31:20+00:00 app[web.1]: Command :: convert '/tmp/Builders_league_united20121204-2-30u6yu.jpg[0]' -auto-orient -resize "120x80" '/tmp/Builders_league_united20121204-2-30u6yu20121204-2-1qpwggh'
+2012-12-04T15:31:20+00:00 app[web.1]: Command :: file -b --mime '/tmp/Builders_league_united20121204-2-30u6yu20121204-2-1qpwggh'
+2012-12-04T15:31:20+00:00 app[web.1]: [paperclip] saving images/23/original/Builders_league_united.jpg
+2012-12-04T15:31:20+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:20+00:00 app[web.1]: [paperclip] saving images/23/medium/Builders_league_united.jpg
+2012-12-04T15:31:20+00:00 app[web.1]: [paperclip] saving images/23/small/Builders_league_united.jpg
+2012-12-04T15:31:20+00:00 app[web.1]: [paperclip] saving images/23/thumb/Builders_league_united.jpg
+2012-12-04T15:31:21+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:21+00:00 app[web.1]: Command :: convert '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]' -auto-orient -resize "600x400>" '/tmp/EngineerBluprints20121204-2-11teeu320121204-2-1umqplr'
+2012-12-04T15:31:22+00:00 app[web.1]: Command :: file -b --mime '/tmp/EngineerBluprints20121204-2-11teeu320121204-2-1umqplr'
+2012-12-04T15:31:22+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:22+00:00 app[web.1]: Command :: convert '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]' -auto-orient -resize "240x160" '/tmp/EngineerBluprints20121204-2-11teeu320121204-2-to998k'
+2012-12-04T15:31:23+00:00 app[web.1]: Command :: file -b --mime '/tmp/EngineerBluprints20121204-2-11teeu320121204-2-to998k'
+2012-12-04T15:31:23+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]'
+2012-12-04T15:31:23+00:00 app[web.1]: Command :: convert '/tmp/EngineerBluprints20121204-2-11teeu3.jpg[0]' -auto-orient -resize "120x80" '/tmp/EngineerBluprints20121204-2-11teeu320121204-2-kc1v8k'
+2012-12-04T15:31:24+00:00 app[web.1]: Command :: file -b --mime '/tmp/EngineerBluprints20121204-2-11teeu320121204-2-kc1v8k'
+2012-12-04T15:31:24+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:24+00:00 app[web.1]: [paperclip] saving images/24/original/EngineerBluprints.jpg
+2012-12-04T15:31:24+00:00 app[web.1]: [paperclip] saving images/24/medium/EngineerBluprints.jpg
+2012-12-04T15:31:24+00:00 app[web.1]: [paperclip] saving images/24/small/EngineerBluprints.jpg
+2012-12-04T15:31:24+00:00 app[web.1]: [paperclip] saving images/24/thumb/EngineerBluprints.jpg
+2012-12-04T15:31:24+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: convert '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]' -auto-orient -resize "600x400>" '/tmp/HeavyTaunt20121204-2-txgu4720121204-2-13esxnn'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: file -b --mime '/tmp/HeavyTaunt20121204-2-txgu4720121204-2-13esxnn'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: convert '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]' -auto-orient -resize "240x160" '/tmp/HeavyTaunt20121204-2-txgu4720121204-2-1kc1xuq'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: file -b --mime '/tmp/HeavyTaunt20121204-2-txgu4720121204-2-1kc1xuq'
+2012-12-04T15:31:25+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: convert '/tmp/HeavyTaunt20121204-2-txgu47.jpg[0]' -auto-orient -resize "120x80" '/tmp/HeavyTaunt20121204-2-txgu4720121204-2-ydfgw5'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: file -b --mime '/tmp/HeavyTaunt20121204-2-txgu4720121204-2-ydfgw5'
+2012-12-04T15:31:26+00:00 app[web.1]: [paperclip] saving images/25/original/HeavyTaunt.jpg
+2012-12-04T15:31:26+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:26+00:00 app[web.1]: [paperclip] saving images/25/medium/HeavyTaunt.jpg
+2012-12-04T15:31:26+00:00 app[web.1]: [paperclip] saving images/25/small/HeavyTaunt.jpg
+2012-12-04T15:31:26+00:00 app[web.1]: [paperclip] saving images/25/thumb/HeavyTaunt.jpg
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:26+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-1i98oe5'
+2012-12-04T15:31:27+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-1i98oe5'
+2012-12-04T15:31:27+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:27+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-7coe5n'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-7coe5n'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-vq2dlk'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-vq2dlk'
+2012-12-04T15:31:28+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:28+00:00 app[web.1]: [paperclip] saving images/26/original/Kawasaki_Z1000_2010_27_1680x1050.jpg
+2012-12-04T15:31:28+00:00 app[web.1]: [paperclip] saving images/26/medium/Kawasaki_Z1000_2010_27_1680x1050.jpg
+2012-12-04T15:31:28+00:00 app[web.1]: [paperclip] saving images/26/small/Kawasaki_Z1000_2010_27_1680x1050.jpg
+2012-12-04T15:31:28+00:00 app[web.1]: [paperclip] saving images/26/thumb/Kawasaki_Z1000_2010_27_1680x1050.jpg
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:28+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-14mgr7s'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-14mgr7s'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-1m0hrtk'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-1m0hrtk'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]'
+2012-12-04T15:31:29+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-14ze723'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-14ze723'
+2012-12-04T15:31:30+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:30+00:00 app[web.1]: [paperclip] saving images/27/original/Kawasaki_Z1000_2010_28_1680x1050.jpg
+2012-12-04T15:31:30+00:00 app[web.1]: [paperclip] saving images/27/medium/Kawasaki_Z1000_2010_28_1680x1050.jpg
+2012-12-04T15:31:30+00:00 app[web.1]: [paperclip] saving images/27/small/Kawasaki_Z1000_2010_28_1680x1050.jpg
+2012-12-04T15:31:30+00:00 app[web.1]: [paperclip] saving images/27/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-5et65z'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-5et65z'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-111kodo'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-111kodo'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh3.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-1qxwtjf'
+2012-12-04T15:31:31+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-1qxwtjf'
+2012-12-04T15:31:31+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:31+00:00 app[web.1]: [paperclip] saving images/28/original/Kawasaki_Z1000_2010_32_1680x1050.jpg
+2012-12-04T15:31:32+00:00 app[web.1]: [paperclip] saving images/28/medium/Kawasaki_Z1000_2010_32_1680x1050.jpg
+2012-12-04T15:31:32+00:00 app[web.1]: [paperclip] saving images/28/small/Kawasaki_Z1000_2010_32_1680x1050.jpg
+2012-12-04T15:31:32+00:00 app[web.1]: [paperclip] saving images/28/thumb/Kawasaki_Z1000_2010_32_1680x1050.jpg
+2012-12-04T15:31:32+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:32+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:32+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:32+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-7iv83w'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-7iv83w'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-1fp2kol'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-1fp2kol'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-14uyssm'
+2012-12-04T15:31:33+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-14uyssm'
+2012-12-04T15:31:33+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:33+00:00 app[web.1]: [paperclip] saving images/29/original/Kawasaki_Z1000_2010_33_1680x1050.jpg
+2012-12-04T15:31:34+00:00 app[web.1]: [paperclip] saving images/29/medium/Kawasaki_Z1000_2010_33_1680x1050.jpg
+2012-12-04T15:31:34+00:00 app[web.1]: [paperclip] saving images/29/small/Kawasaki_Z1000_2010_33_1680x1050.jpg
+2012-12-04T15:31:34+00:00 app[web.1]: [paperclip] saving images/29/thumb/Kawasaki_Z1000_2010_33_1680x1050.jpg
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-1jyegd0'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-1jyegd0'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:34+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-fni2pq'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-fni2pq'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-19i2lmg'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-19i2lmg'
+2012-12-04T15:31:35+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:35+00:00 app[web.1]: [paperclip] saving images/30/original/Kawasaki_Z1000_2010_34_1680x1050.jpg
+2012-12-04T15:31:35+00:00 app[web.1]: [paperclip] saving images/30/medium/Kawasaki_Z1000_2010_34_1680x1050.jpg
+2012-12-04T15:31:35+00:00 app[web.1]: [paperclip] saving images/30/small/Kawasaki_Z1000_2010_34_1680x1050.jpg
+2012-12-04T15:31:35+00:00 app[web.1]: [paperclip] saving images/30/thumb/Kawasaki_Z1000_2010_34_1680x1050.jpg
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:35+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-nejjzg'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-nejjzg'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-17ulzit'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-17ulzit'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-20kpwg'
+2012-12-04T15:31:36+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-20kpwg'
+2012-12-04T15:31:36+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:36+00:00 app[web.1]: [paperclip] saving images/31/original/Kawasaki_Z1000_2010_35_1680x1050.jpg
+2012-12-04T15:31:37+00:00 app[web.1]: [paperclip] saving images/31/medium/Kawasaki_Z1000_2010_35_1680x1050.jpg
+2012-12-04T15:31:37+00:00 app[web.1]: [paperclip] saving images/31/small/Kawasaki_Z1000_2010_35_1680x1050.jpg
+2012-12-04T15:31:37+00:00 app[web.1]: [paperclip] saving images/31/thumb/Kawasaki_Z1000_2010_35_1680x1050.jpg
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-jo93dg'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-jo93dg'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:37+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-1x2ktoo'
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-1x2ktoo'
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]'
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-1y4cm6u'
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-1y4cm6u'
+2012-12-04T15:31:38+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:38+00:00 app[web.1]: [paperclip] saving images/32/original/Kawasaki_Z1000_2010_36_1680x1050.jpg
+2012-12-04T15:31:38+00:00 app[web.1]: [paperclip] saving images/32/medium/Kawasaki_Z1000_2010_36_1680x1050.jpg
+2012-12-04T15:31:38+00:00 app[web.1]: [paperclip] saving images/32/small/Kawasaki_Z1000_2010_36_1680x1050.jpg
+2012-12-04T15:31:38+00:00 app[web.1]: [paperclip] saving images/32/thumb/Kawasaki_Z1000_2010_36_1680x1050.jpg
+2012-12-04T15:31:38+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-18jc9u2'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-18jc9u2'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:39+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-1p3s6fc'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-1p3s6fc'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-1a4pak3'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-1a4pak3'
+2012-12-04T15:31:40+00:00 app[web.1]: [paperclip] saving images/33/original/Kawasaki_Z1000_2010_40_1680x1050.jpg
+2012-12-04T15:31:40+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:40+00:00 app[web.1]: [paperclip] saving images/33/medium/Kawasaki_Z1000_2010_40_1680x1050.jpg
+2012-12-04T15:31:40+00:00 app[web.1]: [paperclip] saving images/33/small/Kawasaki_Z1000_2010_40_1680x1050.jpg
+2012-12-04T15:31:40+00:00 app[web.1]: [paperclip] saving images/33/thumb/Kawasaki_Z1000_2010_40_1680x1050.jpg
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:40+00:00 heroku[router]: at=error code=H12 desc="Request timeout" method=POST path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue= wait= connect= service=30000ms status=503 bytes=0
+2012-12-04T15:31:40+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-8u1uxc'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-8u1uxc'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-uyb8t3'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-uyb8t3'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]'
+2012-12-04T15:31:41+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp52.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-1oulyxx'
+2012-12-04T15:31:42+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-1oulyxx'
+2012-12-04T15:31:42+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:42+00:00 app[web.1]: [paperclip] saving images/34/original/Kawasaki_Z1000_2010_41_1680x1050.jpg
+2012-12-04T15:31:42+00:00 app[web.1]: [paperclip] saving images/34/medium/Kawasaki_Z1000_2010_41_1680x1050.jpg
+2012-12-04T15:31:42+00:00 app[web.1]: [paperclip] saving images/34/small/Kawasaki_Z1000_2010_41_1680x1050.jpg
+2012-12-04T15:31:42+00:00 app[web.1]: [paperclip] saving images/34/thumb/Kawasaki_Z1000_2010_41_1680x1050.jpg
+2012-12-04T15:31:42+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:42+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:42+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-8nx32o'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-8nx32o'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-2l9ud1'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-2l9ud1'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]'
+2012-12-04T15:31:43+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-1d1akks'
+2012-12-04T15:31:44+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-1d1akks'
+2012-12-04T15:31:44+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:44+00:00 app[web.1]: [paperclip] saving images/35/original/Kawasaki_Z1000_2010_45_1680x1050.jpg
+2012-12-04T15:31:44+00:00 app[web.1]: [paperclip] saving images/35/medium/Kawasaki_Z1000_2010_45_1680x1050.jpg
+2012-12-04T15:31:44+00:00 app[web.1]: [paperclip] saving images/35/small/Kawasaki_Z1000_2010_45_1680x1050.jpg
+2012-12-04T15:31:44+00:00 app[web.1]: [paperclip] saving images/35/thumb/Kawasaki_Z1000_2010_45_1680x1050.jpg
+2012-12-04T15:31:44+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:44+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:44+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:44+00:00 app[web.1]: Command :: convert '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]' -auto-orient -resize "600x400>" '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-na4oix'
+2012-12-04T15:31:45+00:00 app[web.1]: Command :: file -b --mime '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-na4oix'
+2012-12-04T15:31:45+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:45+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:45+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:45+00:00 app[web.1]: Command :: convert '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]' -auto-orient -resize "240x160" '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-k9t4ll'
+2012-12-04T15:31:46+00:00 app[web.1]: Command :: file -b --mime '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-k9t4ll'
+2012-12-04T15:31:46+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:46+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:46+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]'
+2012-12-04T15:31:46+00:00 app[web.1]: Command :: convert '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak.jpg[0]' -auto-orient -resize "120x80" '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-1aank91'
+2012-12-04T15:31:46+00:00 app[web.1]: Command :: file -b --mime '/tmp/monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-1aank91'
+2012-12-04T15:31:46+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:46+00:00 app[web.1]: [paperclip] saving images/36/original/monkeynautics_wallpaper.jpg
+2012-12-04T15:31:47+00:00 app[web.1]: [paperclip] saving images/36/medium/monkeynautics_wallpaper.jpg
+2012-12-04T15:31:47+00:00 app[web.1]: [paperclip] saving images/36/small/monkeynautics_wallpaper.jpg
+2012-12-04T15:31:47+00:00 app[web.1]: [paperclip] saving images/36/thumb/monkeynautics_wallpaper.jpg
+2012-12-04T15:31:47+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: convert '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-1gi6lpt'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: file -b --mime '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-1gi6lpt'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: convert '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]' -auto-orient -resize "240x160" '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-11r2tym'
+2012-12-04T15:31:48+00:00 app[web.1]: Command :: file -b --mime '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-11r2tym'
+2012-12-04T15:31:49+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]'
+2012-12-04T15:31:49+00:00 app[web.1]: Command :: convert '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu.jpg[0]' -auto-orient -resize "120x80" '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-rlxkk6'
+2012-12-04T15:31:49+00:00 app[web.1]: Command :: file -b --mime '/tmp/Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-rlxkk6'
+2012-12-04T15:31:49+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:49+00:00 app[web.1]: [paperclip] saving images/37/original/Reliable_excavation_demolition.jpg
+2012-12-04T15:31:50+00:00 app[web.1]: [paperclip] saving images/37/medium/Reliable_excavation_demolition.jpg
+2012-12-04T15:31:50+00:00 app[web.1]: [paperclip] saving images/37/small/Reliable_excavation_demolition.jpg
+2012-12-04T15:31:50+00:00 app[web.1]: [paperclip] saving images/37/thumb/Reliable_excavation_demolition.jpg
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-vipqqr'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-vipqqr'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:50+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-140ffmy'
+2012-12-04T15:31:51+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-140ffmy'
+2012-12-04T15:31:51+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:51+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:51+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]'
+2012-12-04T15:31:51+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-128vy10'
+2012-12-04T15:31:51+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-128vy10'
+2012-12-04T15:31:51+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:51+00:00 app[web.1]: [paperclip] saving images/38/original/Toyota_GT_86_2013_01_1680x1050.jpg
+2012-12-04T15:31:51+00:00 app[web.1]: [paperclip] saving images/38/medium/Toyota_GT_86_2013_01_1680x1050.jpg
+2012-12-04T15:31:51+00:00 app[web.1]: [paperclip] saving images/38/small/Toyota_GT_86_2013_01_1680x1050.jpg
+2012-12-04T15:31:51+00:00 app[web.1]: [paperclip] saving images/38/thumb/Toyota_GT_86_2013_01_1680x1050.jpg
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-kc9nwg'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-kc9nwg'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-2brfmq'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-2brfmq'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]'
+2012-12-04T15:31:52+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-zojbcd'
+2012-12-04T15:31:53+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-zojbcd'
+2012-12-04T15:31:53+00:00 app[web.1]: [paperclip] saving images/39/original/Toyota_GT_86_2013_03_1680x1050.jpg
+2012-12-04T15:31:53+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:53+00:00 app[web.1]: [paperclip] saving images/39/medium/Toyota_GT_86_2013_03_1680x1050.jpg
+2012-12-04T15:31:53+00:00 app[web.1]: [paperclip] saving images/39/small/Toyota_GT_86_2013_03_1680x1050.jpg
+2012-12-04T15:31:53+00:00 app[web.1]: [paperclip] saving images/39/thumb/Toyota_GT_86_2013_03_1680x1050.jpg
+2012-12-04T15:31:53+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:53+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-1vqzfq4'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-1vqzfq4'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:54+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-g96tjr'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-g96tjr'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-ysk1yp'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-ysk1yp'
+2012-12-04T15:31:55+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:55+00:00 app[web.1]: [paperclip] saving images/40/original/Toyota_GT_86_2013_04_1680x1050.jpg
+2012-12-04T15:31:55+00:00 app[web.1]: [paperclip] saving images/40/medium/Toyota_GT_86_2013_04_1680x1050.jpg
+2012-12-04T15:31:55+00:00 app[web.1]: [paperclip] saving images/40/small/Toyota_GT_86_2013_04_1680x1050.jpg
+2012-12-04T15:31:55+00:00 app[web.1]: [paperclip] saving images/40/thumb/Toyota_GT_86_2013_04_1680x1050.jpg
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:55+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-hjh33j'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-hjh33j'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-1tx88cd'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-1tx88cd'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]'
+2012-12-04T15:31:56+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-g15xw4'
+2012-12-04T15:31:57+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-g15xw4'
+2012-12-04T15:31:57+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:57+00:00 app[web.1]: [paperclip] saving images/41/original/Toyota_GT_86_2013_05_1680x1050.jpg
+2012-12-04T15:31:57+00:00 app[web.1]: [paperclip] saving images/41/medium/Toyota_GT_86_2013_05_1680x1050.jpg
+2012-12-04T15:31:57+00:00 app[web.1]: [paperclip] saving images/41/small/Toyota_GT_86_2013_05_1680x1050.jpg
+2012-12-04T15:31:57+00:00 app[web.1]: [paperclip] saving images/41/thumb/Toyota_GT_86_2013_05_1680x1050.jpg
+2012-12-04T15:31:57+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:57+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:57+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:57+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-10r8cwi'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-10r8cwi'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-186qv78'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-186qv78'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-rt7277'
+2012-12-04T15:31:58+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-rt7277'
+2012-12-04T15:31:58+00:00 app[web.1]: [paperclip] saving images/42/original/Toyota_GT_86_2013_07_1680x1050.jpg
+2012-12-04T15:31:58+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:31:58+00:00 app[web.1]: [paperclip] saving images/42/medium/Toyota_GT_86_2013_07_1680x1050.jpg
+2012-12-04T15:31:59+00:00 app[web.1]: [paperclip] saving images/42/small/Toyota_GT_86_2013_07_1680x1050.jpg
+2012-12-04T15:31:59+00:00 app[web.1]: [paperclip] saving images/42/thumb/Toyota_GT_86_2013_07_1680x1050.jpg
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-48id0x'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-48id0x'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:31:59+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-19h42r0'
+2012-12-04T15:32:00+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-19h42r0'
+2012-12-04T15:32:00+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:32:00+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:32:00+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]'
+2012-12-04T15:32:00+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga2.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-buxakv'
+2012-12-04T15:32:00+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-buxakv'
+2012-12-04T15:32:00+00:00 app[web.1]: [paperclip] saving images/43/original/Toyota_GT_86_2013_10_1680x1050.jpg
+2012-12-04T15:32:00+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:00+00:00 app[web.1]: [paperclip] saving images/43/medium/Toyota_GT_86_2013_10_1680x1050.jpg
+2012-12-04T15:32:00+00:00 app[web.1]: [paperclip] saving images/43/small/Toyota_GT_86_2013_10_1680x1050.jpg
+2012-12-04T15:32:00+00:00 app[web.1]: [paperclip] saving images/43/thumb/Toyota_GT_86_2013_10_1680x1050.jpg
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-d4m26c'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-d4m26c'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-79ngku'
+2012-12-04T15:32:01+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-79ngku'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e7.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-zx553i'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-zx553i'
+2012-12-04T15:32:02+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:02+00:00 app[web.1]: [paperclip] saving images/44/original/Toyota_GT_86_2013_11_1680x1050.jpg
+2012-12-04T15:32:02+00:00 app[web.1]: [paperclip] saving images/44/medium/Toyota_GT_86_2013_11_1680x1050.jpg
+2012-12-04T15:32:02+00:00 app[web.1]: [paperclip] saving images/44/small/Toyota_GT_86_2013_11_1680x1050.jpg
+2012-12-04T15:32:02+00:00 app[web.1]: [paperclip] saving images/44/thumb/Toyota_GT_86_2013_11_1680x1050.jpg
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:02+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-1ngxcqf'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-1ngxcqf'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-z35fc0'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-z35fc0'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:03+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]'
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd0.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-9dtpyo'
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-9dtpyo'
+2012-12-04T15:32:04+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:04+00:00 app[web.1]: [paperclip] saving images/45/original/Toyota_GT_86_2013_12_1680x1050.jpg
+2012-12-04T15:32:04+00:00 app[web.1]: [paperclip] saving images/45/medium/Toyota_GT_86_2013_12_1680x1050.jpg
+2012-12-04T15:32:04+00:00 app[web.1]: [paperclip] saving images/45/small/Toyota_GT_86_2013_12_1680x1050.jpg
+2012-12-04T15:32:04+00:00 app[web.1]: [paperclip] saving images/45/thumb/Toyota_GT_86_2013_12_1680x1050.jpg
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:04+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-1mp9v9a'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-1mp9v9a'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-t15ybj'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-t15ybj'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]'
+2012-12-04T15:32:05+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-sblbmm'
+2012-12-04T15:32:06+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-sblbmm'
+2012-12-04T15:32:07+00:00 app[web.1]: [paperclip] saving images/46/original/Toyota_Scion_FR-S_2013_03_2560x1600.jpg
+2012-12-04T15:32:07+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:07+00:00 app[web.1]: [paperclip] saving images/46/medium/Toyota_Scion_FR-S_2013_03_2560x1600.jpg
+2012-12-04T15:32:08+00:00 app[web.1]: [paperclip] saving images/46/small/Toyota_Scion_FR-S_2013_03_2560x1600.jpg
+2012-12-04T15:32:08+00:00 app[web.1]: [paperclip] saving images/46/thumb/Toyota_Scion_FR-S_2013_03_2560x1600.jpg
+2012-12-04T15:32:08+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:08+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-18dluux'
+2012-12-04T15:32:10+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-18dluux'
+2012-12-04T15:32:10+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:10+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:10+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:10+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-1iai5dr'
+2012-12-04T15:32:11+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-1iai5dr'
+2012-12-04T15:32:11+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]'
+2012-12-04T15:32:11+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-kapnjk'
+2012-12-04T15:32:12+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-kapnjk'
+2012-12-04T15:32:12+00:00 app[web.1]: [paperclip] saving images/47/original/Toyota_Scion_FR-S_2013_04_2560x1600.jpg
+2012-12-04T15:32:12+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:12+00:00 app[web.1]: [paperclip] saving images/47/medium/Toyota_Scion_FR-S_2013_04_2560x1600.jpg
+2012-12-04T15:32:12+00:00 app[web.1]: [paperclip] saving images/47/small/Toyota_Scion_FR-S_2013_04_2560x1600.jpg
+2012-12-04T15:32:12+00:00 app[web.1]: [paperclip] saving images/47/thumb/Toyota_Scion_FR-S_2013_04_2560x1600.jpg
+2012-12-04T15:32:12+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:13+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-f2y95f'
+2012-12-04T15:32:13+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-f2y95f'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-1rcfdid'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-1rcfdid'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]'
+2012-12-04T15:32:14+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp8.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-qda9mj'
+2012-12-04T15:32:15+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-qda9mj'
+2012-12-04T15:32:15+00:00 app[web.1]: [paperclip] saving images/48/original/Toyota_Scion_FR-S_2013_05_2560x1600.jpg
+2012-12-04T15:32:15+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:15+00:00 app[web.1]: [paperclip] saving images/48/medium/Toyota_Scion_FR-S_2013_05_2560x1600.jpg
+2012-12-04T15:32:16+00:00 app[web.1]: [paperclip] saving images/48/small/Toyota_Scion_FR-S_2013_05_2560x1600.jpg
+2012-12-04T15:32:16+00:00 app[web.1]: [paperclip] saving images/48/thumb/Toyota_Scion_FR-S_2013_05_2560x1600.jpg
+2012-12-04T15:32:16+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:16+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-1xzi1w8'
+2012-12-04T15:32:16+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-1xzi1w8'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-6rqwkl'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-6rqwkl'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]'
+2012-12-04T15:32:18+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-919l8b'
+2012-12-04T15:32:18+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-919l8b'
+2012-12-04T15:32:18+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:18+00:00 app[web.1]: [paperclip] saving images/49/original/Toyota_Scion_FR-S_2013_06_2560x1600.jpg
+2012-12-04T15:32:18+00:00 app[web.1]: [paperclip] saving images/49/medium/Toyota_Scion_FR-S_2013_06_2560x1600.jpg
+2012-12-04T15:32:18+00:00 app[web.1]: [paperclip] saving images/49/small/Toyota_Scion_FR-S_2013_06_2560x1600.jpg
+2012-12-04T15:32:18+00:00 app[web.1]: [paperclip] saving images/49/thumb/Toyota_Scion_FR-S_2013_06_2560x1600.jpg
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-hl0i6n'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-hl0i6n'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:20+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-1kszkix'
+2012-12-04T15:32:20+00:00 heroku[router]: at=error code=H12 desc="Request timeout" method=GET path=/photos/ host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue= wait= connect= service=30000ms status=503 bytes=0
+2012-12-04T15:32:20+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-1kszkix'
+2012-12-04T15:32:20+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]'
+2012-12-04T15:32:20+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b8.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-1vvi73f'
+2012-12-04T15:32:21+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-1vvi73f'
+2012-12-04T15:32:21+00:00 app[web.1]: [paperclip] saving images/50/original/Toyota_Scion_FR-S_2013_07_2560x1600.jpg
+2012-12-04T15:32:21+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:21+00:00 app[web.1]: [paperclip] saving images/50/medium/Toyota_Scion_FR-S_2013_07_2560x1600.jpg
+2012-12-04T15:32:21+00:00 app[web.1]: [paperclip] saving images/50/small/Toyota_Scion_FR-S_2013_07_2560x1600.jpg
+2012-12-04T15:32:21+00:00 app[web.1]: [paperclip] saving images/50/thumb/Toyota_Scion_FR-S_2013_07_2560x1600.jpg
+2012-12-04T15:32:21+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-1ipgr6x'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-1ipgr6x'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:22+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-ok68r8'
+2012-12-04T15:32:23+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-ok68r8'
+2012-12-04T15:32:23+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]'
+2012-12-04T15:32:23+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw0.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-1tdnkl8'
+2012-12-04T15:32:24+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-1tdnkl8'
+2012-12-04T15:32:24+00:00 app[web.1]: [paperclip] saving images/51/original/Toyota_Scion_FR-S_2013_12_2560x1600.jpg
+2012-12-04T15:32:24+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:24+00:00 app[web.1]: [paperclip] saving images/51/medium/Toyota_Scion_FR-S_2013_12_2560x1600.jpg
+2012-12-04T15:32:24+00:00 app[web.1]: [paperclip] saving images/51/small/Toyota_Scion_FR-S_2013_12_2560x1600.jpg
+2012-12-04T15:32:24+00:00 app[web.1]: [paperclip] saving images/51/thumb/Toyota_Scion_FR-S_2013_12_2560x1600.jpg
+2012-12-04T15:32:24+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:24+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-a10yqd'
+2012-12-04T15:32:25+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-a10yqd'
+2012-12-04T15:32:25+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:25+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-rfu3gb'
+2012-12-04T15:32:26+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-rfu3gb'
+2012-12-04T15:32:26+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]'
+2012-12-04T15:32:26+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u6.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-1j8qd48'
+2012-12-04T15:32:26+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-1j8qd48'
+2012-12-04T15:32:26+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-04T15:32:26+00:00 app[web.1]: [paperclip] saving images/52/original/Toyota_Scion_FR-S_2013_13_2560x1600.jpg
+2012-12-04T15:32:27+00:00 app[web.1]: [paperclip] saving images/52/medium/Toyota_Scion_FR-S_2013_13_2560x1600.jpg
+2012-12-04T15:32:27+00:00 app[web.1]: [paperclip] saving images/52/small/Toyota_Scion_FR-S_2013_13_2560x1600.jpg
+2012-12-04T15:32:27+00:00 app[web.1]: [paperclip] saving images/52/thumb/Toyota_Scion_FR-S_2013_13_2560x1600.jpg
+2012-12-04T15:32:27+00:00 app[web.1]: Completed 200 OK in 76540ms (Views: 113.7ms | ActiveRecord: 1192.2ms)
+2012-12-04T15:32:27+00:00 app[web.1]:   Rendered upload/upload_photos.html.erb within layouts/application (225.7ms)
+2012-12-04T15:32:27+00:00 app[web.1]: Started GET "/photos/" for 163.231.6.67 at 2012-12-04 15:32:27 +0000
+2012-12-04T15:32:27+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.19319 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>743346,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: 1680x1050_medic.jpg,:key=>"images/20/original/1680x1050_medic.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.079648 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>55441,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: 1680x1050_medic20121204-2-8ynyfb20121204-2-13ao3q9,:key=>"images/20/medium/1680x1050_medic.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.055248 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>12137,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: 1680x1050_medic20121204-2-8ynyfb20121204-2-qwrlff,:key=>"images/20/small/1680x1050_medic.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.070028 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>18806,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: 1920x1080_2fix20121204-2-8mkran20121204-2-1qcu7cf,:key=>"images/21/small/1920x1080_2fix.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.05527 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>69718,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: 1920x1080_2fix20121204-2-8mkran20121204-2-155ullh,:key=>"images/21/medium/1920x1080_2fix.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.045677 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>6791,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: 1920x1080_2fix20121204-2-8mkran20121204-2-n50ofq,:key=>"images/21/thumb/1920x1080_2fix.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.04063 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4282,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: 1680x1050_medic20121204-2-8ynyfb20121204-2-1nyug96,:key=>"images/20/thumb/1680x1050_medic.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.14284 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>298592,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Black_team.jpg,:key=>"images/22/original/Black_team.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.157215 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>824754,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: 1920x1080_2fix.jpg,:key=>"images/21/original/1920x1080_2fix.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.082249 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>35959,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Black_team20121204-2-czwu8x20121204-2-pze6lo,:key=>"images/22/medium/Black_team.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.039876 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>10673,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Black_team20121204-2-czwu8x20121204-2-39i4qk,:key=>"images/22/small/Black_team.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.181572 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>381498,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Builders_league_united.jpg,:key=>"images/23/original/Builders_league_united.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.216603 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>561305,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: EngineerBluprints.jpg,:key=>"images/24/original/EngineerBluprints.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.088955 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4234,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Black_team20121204-2-czwu8x20121204-2-883s9n,:key=>"images/22/thumb/Black_team.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.106523 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>18224,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-111kodo,:key=>"images/28/small/Kawasaki_Z1000_2010_32_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.044727 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>6161,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-1qxwtjf,:key=>"images/28/thumb/Kawasaki_Z1000_2010_32_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.132408 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>199273,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_33_1680x1050.jpg,:key=>"images/29/original/Kawasaki_Z1000_2010_33_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.07065 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>70194,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-7iv83w,:key=>"images/29/medium/Kawasaki_Z1000_2010_33_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.157485 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>28573,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Builders_league_united20121204-2-30u6yu20121204-2-15dsky1,:key=>"images/23/medium/Builders_league_united.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.054643 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>19476,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: HeavyTaunt20121204-2-txgu4720121204-2-13esxnn,:key=>"images/25/medium/HeavyTaunt.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.037409 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5651,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: HeavyTaunt20121204-2-txgu4720121204-2-1kc1xuq,:key=>"images/25/small/HeavyTaunt.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.092211 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>168618,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_27_1680x1050.jpg,:key=>"images/26/original/Kawasaki_Z1000_2010_27_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.078565 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>2765,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Builders_league_united20121204-2-30u6yu20121204-2-1qpwggh,:key=>"images/23/thumb/Builders_league_united.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.312762 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>7163,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Builders_league_united20121204-2-30u6yu20121204-2-az69l0,:key=>"images/23/small/Builders_league_united.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.094836 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>9853,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-1m0hrtk,:key=>"images/27/small/Kawasaki_Z1000_2010_28_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.102265 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>143116,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_28_1680x1050.jpg,:key=>"images/27/original/Kawasaki_Z1000_2010_28_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.068404 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>55732,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: EngineerBluprints20121204-2-11teeu320121204-2-1umqplr,:key=>"images/24/medium/EngineerBluprints.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.120843 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>12286,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: EngineerBluprints20121204-2-11teeu320121204-2-to998k,:key=>"images/24/small/EngineerBluprints.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.061575 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>16415,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-1fp2kol,:key=>"images/29/small/Kawasaki_Z1000_2010_33_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.039522 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4715,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-20kpwg,:key=>"images/31/thumb/Kawasaki_Z1000_2010_35_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.072642 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>182378,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_36_1680x1050.jpg,:key=>"images/32/original/Kawasaki_Z1000_2010_36_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.06695 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>62545,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-jo93dg,:key=>"images/32/medium/Kawasaki_Z1000_2010_36_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.052256 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5315,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-1y4cm6u,:key=>"images/32/thumb/Kawasaki_Z1000_2010_36_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.090063 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>68944,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: HeavyTaunt.jpg,:key=>"images/25/original/HeavyTaunt.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.111438 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>286813,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_41_1680x1050.jpg,:key=>"images/34/original/Kawasaki_Z1000_2010_41_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.047053 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>15286,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_36_1680x105020121204-2-e6fu5q20121204-2-1x2ktoo,:key=>"images/32/small/Kawasaki_Z1000_2010_36_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.055461 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4363,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: EngineerBluprints20121204-2-11teeu320121204-2-kc1v8k,:key=>"images/24/thumb/EngineerBluprints.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.04052 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>2313,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: HeavyTaunt20121204-2-txgu4720121204-2-ydfgw5,:key=>"images/25/thumb/HeavyTaunt.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.07855 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>101557,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-8u1uxc,:key=>"images/34/medium/Kawasaki_Z1000_2010_41_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.055218 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>25465,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-uyb8t3,:key=>"images/34/small/Kawasaki_Z1000_2010_41_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.044162 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>53816,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-1i98oe5,:key=>"images/26/medium/Kawasaki_Z1000_2010_27_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.143646 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>18962,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-2l9ud1,:key=>"images/35/small/Kawasaki_Z1000_2010_45_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.065424 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>90472,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-8nx32o,:key=>"images/35/medium/Kawasaki_Z1000_2010_45_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.090947 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5811,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_45_1680x105020121204-2-1hqqerr20121204-2-1d1akks,:key=>"images/35/thumb/Kawasaki_Z1000_2010_45_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.256784 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>8458,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_41_1680x105020121204-2-1ogqp5220121204-2-1oulyxx,:key=>"images/34/thumb/Kawasaki_Z1000_2010_41_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.037852 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>11839,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-7coe5n,:key=>"images/26/small/Kawasaki_Z1000_2010_27_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.062039 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4056,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_27_1680x105020121204-2-16xmnkw20121204-2-vq2dlk,:key=>"images/26/thumb/Kawasaki_Z1000_2010_27_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.038493 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>2808,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-1aank91,:key=>"images/36/thumb/monkeynautics_wallpaper.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.078974 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>44702,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-14mgr7s,:key=>"images/27/medium/Kawasaki_Z1000_2010_28_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.41465 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>583637,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: monkeynautics_wallpaper.jpg,:key=>"images/36/original/monkeynautics_wallpaper.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.04575 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>7007,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-k9t4ll,:key=>"images/36/small/monkeynautics_wallpaper.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.060406 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>8889,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-11r2tym,:key=>"images/37/small/Reliable_excavation_demolition.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.078486 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>67783,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-1jyegd0,:key=>"images/30/medium/Kawasaki_Z1000_2010_34_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.039585 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5561,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_33_1680x105020121204-2-n4ibwq20121204-2-14uyssm,:key=>"images/29/thumb/Kawasaki_Z1000_2010_33_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.065352 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>3461,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_28_1680x105020121204-2-17h0ypy20121204-2-14ze723,:key=>"images/27/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.104451 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>219006,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_34_1680x1050.jpg,:key=>"images/30/original/Kawasaki_Z1000_2010_34_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.176663 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>244003,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_32_1680x1050.jpg,:key=>"images/28/original/Kawasaki_Z1000_2010_32_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.064437 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>59169,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-vipqqr,:key=>"images/38/medium/Toyota_GT_86_2013_01_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.09947 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>66069,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-nejjzg,:key=>"images/31/medium/Kawasaki_Z1000_2010_35_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.119224 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>225880,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_40_1680x1050.jpg,:key=>"images/33/original/Kawasaki_Z1000_2010_40_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.036772 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4927,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-19i2lmg,:key=>"images/30/thumb/Kawasaki_Z1000_2010_34_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.099907 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>214510,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_35_1680x1050.jpg,:key=>"images/31/original/Kawasaki_Z1000_2010_35_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.096753 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>41646,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-1gi6lpt,:key=>"images/37/medium/Reliable_excavation_demolition.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.038249 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>16405,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-1p3s6fc,:key=>"images/33/small/Kawasaki_Z1000_2010_40_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.222552 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>302364,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Kawasaki_Z1000_2010_45_1680x1050.jpg,:key=>"images/35/original/Kawasaki_Z1000_2010_45_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.046952 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>71436,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-18jc9u2,:key=>"images/33/medium/Kawasaki_Z1000_2010_40_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.081007 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>14854,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-2brfmq,:key=>"images/39/small/Toyota_GT_86_2013_03_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.437625 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>550062,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Reliable_excavation_demolition.jpg,:key=>"images/37/original/Reliable_excavation_demolition.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.039322 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>15942,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-g96tjr,:key=>"images/40/small/Toyota_GT_86_2013_04_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.131494 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>225475,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_10_1680x1050.jpg,:key=>"images/43/original/Toyota_GT_86_2013_10_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.056493 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>70573,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-48id0x,:key=>"images/43/medium/Toyota_GT_86_2013_10_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.047897 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5399,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-buxakv,:key=>"images/43/thumb/Toyota_GT_86_2013_10_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.06475 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>77538,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-1vqzfq4,:key=>"images/40/medium/Toyota_GT_86_2013_04_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.046278 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4606,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-rt7277,:key=>"images/42/thumb/Toyota_GT_86_2013_07_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.100886 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>174187,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_01_1680x1050.jpg,:key=>"images/38/original/Toyota_GT_86_2013_01_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.049577 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5152,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-zojbcd,:key=>"images/39/thumb/Toyota_GT_86_2013_03_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.041682 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>3207,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Reliable_excavation_demolition20121204-2-1vgt2cu20121204-2-rlxkk6,:key=>"images/37/thumb/Reliable_excavation_demolition.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.149653 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>245894,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_11_1680x1050.jpg,:key=>"images/44/original/Toyota_GT_86_2013_11_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.048773 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4329,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-zx553i,:key=>"images/44/thumb/Toyota_GT_86_2013_11_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.120144 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>59284,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-1ngxcqf,:key=>"images/45/medium/Toyota_GT_86_2013_12_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.085584 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>13188,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-79ngku,:key=>"images/44/small/Toyota_GT_86_2013_11_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.044513 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>15996,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_10_1680x105020121204-2-1suwga220121204-2-19h42r0,:key=>"images/43/small/Toyota_GT_86_2013_10_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.067962 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>63194,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_11_1680x105020121204-2-sfk5e720121204-2-d4m26c,:key=>"images/44/medium/Toyota_GT_86_2013_11_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.055435 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>13530,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-140ffmy,:key=>"images/38/small/Toyota_GT_86_2013_01_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.074003 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4618,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_01_1680x105020121204-2-1xlc02c20121204-2-128vy10,:key=>"images/38/thumb/Toyota_GT_86_2013_01_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.110491 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>9957,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-t15ybj,:key=>"images/46/small/Toyota_Scion_FR-S_2013_03_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.041935 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>3668,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-sblbmm,:key=>"images/46/thumb/Toyota_Scion_FR-S_2013_03_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.158784 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>219470,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_12_1680x1050.jpg,:key=>"images/45/original/Toyota_GT_86_2013_12_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.08057 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>41988,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_03_2560x160020121204-2-ncw8km20121204-2-1mp9v9a,:key=>"images/46/medium/Toyota_Scion_FR-S_2013_03_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.072612 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>80085,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_32_1680x105020121204-2-v7gnh320121204-2-5et65z,:key=>"images/28/medium/Kawasaki_Z1000_2010_32_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.072485 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>65841,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_03_1680x105020121204-2-2s8qji20121204-2-kc9nwg,:key=>"images/39/medium/Toyota_GT_86_2013_03_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.036596 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5339,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_04_1680x105020121204-2-dylxlj20121204-2-ysk1yp,:key=>"images/40/thumb/Toyota_GT_86_2013_04_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.041578 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>40800,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-18dluux,:key=>"images/47/medium/Toyota_Scion_FR-S_2013_04_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.112532 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>260771,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_04_2560x1600.jpg,:key=>"images/47/original/Toyota_Scion_FR-S_2013_04_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.044534 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>14798,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_34_1680x105020121204-2-4n5hoh20121204-2-fni2pq,:key=>"images/30/small/Kawasaki_Z1000_2010_34_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.184823 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>289828,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_05_1680x1050.jpg,:key=>"images/41/original/Toyota_GT_86_2013_05_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.052245 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>80942,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-hjh33j,:key=>"images/41/medium/Toyota_GT_86_2013_05_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.116038 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>303975,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_04_1680x1050.jpg,:key=>"images/40/original/Toyota_GT_86_2013_04_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.167256 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>279458,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_05_2560x1600.jpg,:key=>"images/48/original/Toyota_Scion_FR-S_2013_05_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.065565 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>13776,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-186qv78,:key=>"images/42/small/Toyota_GT_86_2013_07_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.117082 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>240177,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_07_1680x1050.jpg,:key=>"images/42/original/Toyota_GT_86_2013_07_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.054128 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>44759,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-f2y95f,:key=>"images/48/medium/Toyota_Scion_FR-S_2013_05_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.039674 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>10960,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-1rcfdid,:key=>"images/48/small/Toyota_Scion_FR-S_2013_05_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.051077 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4153,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_05_2560x160020121204-2-olvtp820121204-2-qda9mj,:key=>"images/48/thumb/Toyota_Scion_FR-S_2013_05_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.047228 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4406,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-9dtpyo,:key=>"images/45/thumb/Toyota_GT_86_2013_12_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.051076 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5641,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-g15xw4,:key=>"images/41/thumb/Toyota_GT_86_2013_05_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.135461 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>390653,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_06_2560x1600.jpg,:key=>"images/49/original/Toyota_Scion_FR-S_2013_06_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.049624 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>14219,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_35_1680x105020121204-2-1yhy2ty20121204-2-17ulzit,:key=>"images/31/small/Kawasaki_Z1000_2010_35_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.097477 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>213081,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_GT_86_2013_03_1680x1050.jpg,:key=>"images/39/original/Toyota_GT_86_2013_03_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.054241 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>12645,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_12_1680x105020121204-2-1h1hwd020121204-2-z35fc0,:key=>"images/45/small/Toyota_GT_86_2013_12_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.051468 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>59165,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-1xzi1w8,:key=>"images/49/medium/Toyota_Scion_FR-S_2013_06_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.118607 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>67207,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_07_1680x105020121204-2-1ki6ntd20121204-2-10r8cwi,:key=>"images/42/medium/Toyota_GT_86_2013_07_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.037635 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5689,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Kawasaki_Z1000_2010_40_1680x105020121204-2-1955m4b20121204-2-1a4pak3,:key=>"images/33/thumb/Kawasaki_Z1000_2010_40_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.043239 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>9959,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-1iai5dr,:key=>"images/47/small/Toyota_Scion_FR-S_2013_04_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.03513 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>13950,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-6rqwkl,:key=>"images/49/small/Toyota_Scion_FR-S_2013_06_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.528187 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>264169,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_03_2560x1600.jpg,:key=>"images/46/original/Toyota_Scion_FR-S_2013_03_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.150101 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>436514,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_07_2560x1600.jpg,:key=>"images/50/original/Toyota_Scion_FR-S_2013_07_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.120834 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>25222,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: monkeynautics_wallpaper20121204-2-15fi0ak20121204-2-na4oix,:key=>"images/36/medium/monkeynautics_wallpaper.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.073868 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>68923,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-hl0i6n,:key=>"images/50/medium/Toyota_Scion_FR-S_2013_07_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.04487 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>16019,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-1kszkix,:key=>"images/50/small/Toyota_Scion_FR-S_2013_07_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.162979 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5536,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_07_2560x160020121204-2-1xv07b820121204-2-1vvi73f,:key=>"images/50/thumb/Toyota_Scion_FR-S_2013_07_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.175636 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>481370,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_12_2560x1600.jpg,:key=>"images/51/original/Toyota_Scion_FR-S_2013_12_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.08563 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>57799,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-1ipgr6x,:key=>"images/51/medium/Toyota_Scion_FR-S_2013_12_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.046541 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>17048,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_GT_86_2013_05_1680x105020121204-2-z9zssc20121204-2-1tx88cd,:key=>"images/41/small/Toyota_GT_86_2013_05_1680x1050.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.099297 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>12772,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-ok68r8,:key=>"images/51/small/Toyota_Scion_FR-S_2013_12_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.056979 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>3658,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_04_2560x160020121204-2-1kvh87w20121204-2-kapnjk,:key=>"images/47/thumb/Toyota_Scion_FR-S_2013_04_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.093268 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>5021,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_06_2560x160020121204-2-pnoltj20121204-2-919l8b,:key=>"images/49/thumb/Toyota_Scion_FR-S_2013_06_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.113275 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>4270,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_12_2560x160020121204-2-1sb8mw020121204-2-1tdnkl8,:key=>"images/51/thumb/Toyota_Scion_FR-S_2013_12_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.278231 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>648772,:content_type=>"image/jpeg",:data=>Paperclip::UploadedFileAdapter: Toyota_Scion_FR-S_2013_13_2560x1600.jpg,:key=>"images/52/original/Toyota_Scion_FR-S_2013_13_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.050593 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>105229,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-a10yqd,:key=>"images/52/medium/Toyota_Scion_FR-S_2013_13_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.153591 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>22816,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-rfu3gb,:key=>"images/52/small/Toyota_Scion_FR-S_2013_13_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: [AWS S3 200 0.046181 0 retries] put_object(:acl=>:public_read,:bucket_name=>"emathias.photos",:content_length=>7115,:content_type=>"image/jpeg",:data=>Paperclip::FileAdapter: Toyota_Scion_FR-S_2013_13_2560x160020121204-2-1nid0u620121204-2-1j8qd48,:key=>"images/52/thumb/Toyota_Scion_FR-S_2013_13_2560x1600.jpg")  
+2012-12-04T15:32:27+00:00 app[web.1]: 
+2012-12-04T15:32:27+00:00 app[web.1]: Completed 200 OK in 130ms (Views: 120.9ms | ActiveRecord: 3.1ms)
+2012-12-04T15:32:27+00:00 app[web.1]: Started GET "/" for 163.231.6.67 at 2012-12-04 15:32:27 +0000
+2012-12-04T15:32:27+00:00 app[web.1]: Processing by PagesController#index as HTML
+2012-12-04T15:32:27+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (119.2ms)
+2012-12-04T15:32:27+00:00 app[web.1]:   Rendered pages/index.html.erb within layouts/application (0.0ms)
+2012-12-04T15:32:27+00:00 heroku[router]: at=info method=GET path=/ host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=1956ms status=304 bytes=0
+2012-12-04T15:32:27+00:00 app[web.1]: Completed 200 OK in 2ms (Views: 1.5ms | ActiveRecord: 0.0ms)
+2012-12-04T15:32:31+00:00 app[web.1]: Started GET "/photos" for 167.68.114.5 at 2012-12-04 15:32:31 +0000
+2012-12-04T15:32:31+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-04T15:32:31+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (154.8ms)
+2012-12-04T15:32:31+00:00 app[web.1]: Completed 200 OK in 161ms (Views: 156.1ms | ActiveRecord: 2.6ms)
+2012-12-04T15:32:31+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=178ms status=200 bytes=33381
+2012-12-04T15:32:31+00:00 heroku[router]: at=info method=GET path=/assets/application-33323dafbbdf7842324c6cceb2cc2ee3.js host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=7ms status=304 bytes=0
+2012-12-04T15:32:31+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-04 15:32:31 +0000
+2012-12-04T15:32:31+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-04T15:32:31+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (95.7ms)
+2012-12-04T15:32:31+00:00 app[web.1]: Completed 200 OK in 103ms (Views: 97.3ms | ActiveRecord: 2.9ms)
+2012-12-04T15:32:31+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=182ms status=200 bytes=33381
+2012-12-04T15:32:32+00:00 heroku[router]: at=info method=GET path=/favicon.ico host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=8ms status=304 bytes=0
+2012-12-04T15:32:38+00:00 app[web.1]: Started GET "/photos/" for 167.68.114.5 at 2012-12-04 15:32:38 +0000
+2012-12-04T15:32:38+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-04T15:32:38+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (99.0ms)
+2012-12-04T15:32:38+00:00 app[web.1]: Completed 200 OK in 106ms (Views: 101.4ms | ActiveRecord: 2.7ms)
+2012-12-04T15:32:38+00:00 heroku[router]: at=info method=GET path=/photos/ host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=133ms status=200 bytes=33381
+2012-12-04T15:32:56+00:00 app[web.1]: Started GET "/photos/33" for 163.231.6.67 at 2012-12-04 15:32:56 +0000
+2012-12-04T15:32:56+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-04T15:32:56+00:00 app[web.1]:   Parameters: {"id"=>"33"}
+2012-12-04T15:32:56+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (5.5ms)
+2012-12-04T15:32:56+00:00 heroku[router]: at=info method=GET path=/photos/33 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=20ms status=200 bytes=1893
+2012-12-04T15:32:56+00:00 app[web.1]: Completed 200 OK in 11ms (Views: 7.3ms | ActiveRecord: 2.3ms)
+2012-12-04T15:33:26+00:00 app[web.1]: Started GET "/photos/52" for 167.68.114.5 at 2012-12-04 15:33:26 +0000
+2012-12-04T15:33:26+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-04T15:33:26+00:00 app[web.1]:   Parameters: {"id"=>"52"}
+2012-12-04T15:33:26+00:00 app[web.1]: Completed 200 OK in 40ms (Views: 6.0ms | ActiveRecord: 33.0ms)
+2012-12-04T15:33:26+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (4.3ms)
+2012-12-04T15:33:26+00:00 heroku[router]: at=info method=GET path=/photos/52 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=4ms service=56ms status=200 bytes=1920

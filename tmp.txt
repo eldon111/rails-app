@@ -1,0 +1,1009 @@
+2012-12-03T21:44:41+00:00 heroku[router]: at=info method=GET path=/favicon.ico host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=5ms status=304 bytes=0
+2012-12-03T21:44:42+00:00 app[web.1]: Started GET "/photos/upload" for 167.68.114.5 at 2012-12-03 21:44:42 +0000
+2012-12-03T21:44:42+00:00 app[web.1]: Processing by UploadController#index as HTML
+2012-12-03T21:44:42+00:00 app[web.1]:   Rendered albums/_form.html.erb (4.4ms)
+2012-12-03T21:44:42+00:00 app[web.1]: Completed 200 OK in 10ms (Views: 8.8ms | ActiveRecord: 1.2ms)
+2012-12-03T21:44:42+00:00 app[web.1]:   Rendered upload/index.html.erb within layouts/application (8.9ms)
+2012-12-03T21:44:42+00:00 heroku[router]: at=info method=GET path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=20ms status=304 bytes=0
+2012-12-03T21:44:45+00:00 app[web.1]: Completed 200 OK in 2ms (Views: 1.9ms | ActiveRecord: 0.0ms)
+2012-12-03T21:44:45+00:00 app[web.1]: Processing by PagesController#index as HTML
+2012-12-03T21:44:45+00:00 app[web.1]:   Rendered pages/index.html.erb within layouts/application (0.0ms)
+2012-12-03T21:44:45+00:00 app[web.1]: Started GET "/" for 163.231.6.67 at 2012-12-03 21:44:45 +0000
+2012-12-03T21:44:45+00:00 heroku[router]: at=info method=GET path=/ host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=11ms status=304 bytes=0
+2012-12-03T21:44:45+00:00 heroku[router]: at=info method=GET path=/assets/application-33323dafbbdf7842324c6cceb2cc2ee3.js host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=304 bytes=0
+2012-12-03T21:44:46+00:00 heroku[rout
+er]: at=info method=GET path=/about host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=6ms service=20ms status=200 bytes=1014
+2012-12-03T21:44:46+00:00 app[web.1]:   Rendered pages/about.html.erb within layouts/application (0.0ms)
+2012-12-03T21:44:46+00:00 app[web.1]: Processing by PagesController#about as HTML
+2012-12-03T21:44:46+00:00 app[web.1]: Completed 200 OK in 1ms (Views: 1.1ms | ActiveRecord: 0.0ms)
+2012-12-03T21:44:46+00:00 app[web.1]: Started GET "/about" for 163.231.6.67 at 2012-12-03 21:44:46 +0000
+2012-12-03T21:44:47+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-03 21:44:47 +0000
+2012-12-03T21:44:47+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:44:47+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (3.2ms)
+2012-12-03T21:44:47+00:00 app[web.1]: Completed 200 OK in 6ms (Views: 4.4ms | ActiveRecord: 1.2ms)
+2012-12-03T21:44:47+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:44:51+00:00 app[web.1]: Started GET "/photos/1/edit" for 163.231.6.67 at 2012-12-03 21:44:51 +0000
+2012-12-03T21:44:51+00:00 app[web.1]:   Parameters: {"id"=>"1"}
+2012-12-03T21:44:51+00:00 app[web.1]: Processing by PhotosController#edit as HTML
+2012-12-03T21:44:51+00:00 app[web.1]:   Rendered photos/_form.html.erb (3.8ms)
+2012-12-03T21:44:51+00:00 app[web.1]:   Rendered photos/edit.html.erb within layouts/application (4.9ms)
+2012-12-03T21:44:51+00:00 app[web.1]: Completed 200 OK in 8ms (Views: 6.1ms | ActiveRecord: 1.2ms)
+2012-12-03T21:44:54+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:44:54+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=15ms status=304 bytes=0
+2012-12-03T21:44:54+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-03 21:44:54 +0000
+2012-12-03T21:44:54+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (2.9ms)
+2012-12-03T21:44:54+00:00 app[web.1]: Completed 200 OK in 6ms (Views: 4.5ms | ActiveRecord: 1.2ms)
+2012-12-03T21:44:54+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=5ms status=304 bytes=0
+2012-12-03T21:45:11+00:00 app[web.1]: Started GET "/photos/upload" for 163.231.6.67 at 2012-12-03 21:45:11 +0000
+2012-12-03T21:45:11+00:00 app[web.1]: Completed 200 OK in 10ms (Views: 8.0ms | ActiveRecord: 1.2ms)
+2012-12-03T21:45:11+00:00 app[web.1]: Processing by UploadController#index as HTML
+2012-12-03T21:45:11+00:00 heroku[router]: at=info method=GET path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=21ms status=200 bytes=5146
+2012-12-03T21:45:11+00:00 app[web.1]:   Rendered albums/_form.html.erb (2.2ms)
+2012-12-03T21:45:11+00:00 app[web.1]:   Rendered upload/index.html.erb within layouts/application (8.1ms)
+2012-12-03T21:46:36+00:00 app[web.1]: Started POST "/albums" for 167.68.114.5 at 2012-12-03 21:46:36 +0000
+2012-12-03T21:46:36+00:00 app[web.1]: Processing by AlbumsController#create as JS
+2012-12-03T21:46:36+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"c5NAIRlyqx1A6VEthuQwA6W0+/KIlHVuYuKnkuM4g4Q=", "taken_at"=>"2012 Dec 03", "album"=>{"title"=>"nature", "shortdesc"=>"", "longdesc"=>""}, "commit"=>"Create Album"}
+2012-12-03T21:46:36+00:00 heroku[router]: at=info method=POST path=/albums host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=213ms status=200 bytes=349
+2012-12-03T21:46:36+00:00 app[web.1]:   Rendered albums/create.js.erb (148.2ms)
+2012-12-03T21:46:36+00:00 app[web.1]: Completed 200 OK in 186ms (Views: 144.7ms | ActiveRecord: 33.9ms)
+2012-12-03T21:46:43+00:00 app[web.1]: Started POST "/photos/upload" for 167.68.114.5 at 2012-12-03 21:46:43 +0000
+2012-12-03T21:46:43+00:00 app[web.1]: Processi
+ng by UploadController#upload_photos as HTML
+2012-12-03T21:46:43+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"c5NAIRlyqx1A6VEthuQwA6W0+/KIlHVuYuKnkuM4g4Q=", "image"=>{"asset"=>[#<ActionDispatch::Http::UploadedFile:0x00000005684d40 @original_filename="US-wp1.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"US-wp1.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1u6phrg>>, #<ActionDispatch::Http::UploadedFile:0x00000005684ca0 @original_filename="US-wp2.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"US-wp2.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-11nbp44>>, #<ActionDispatch::Http::UploadedFile:0x00000005684c28 @original_filename="US-wp3.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"US-wp3.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-p97bp6>>, #<ActionDispa
+2012-12-03T21:46:43+00:00 app[web.1]: tch::Http::UploadedFile:0x00000005684bb0 @original_filename="US-wp4.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"US-wp4.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-107js95>>, #<ActionDispatch::Http::UploadedFile:0x00000005684b38 @original_filename="US-wp5.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"US-wp5.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-oe2u2y>>, #<ActionDispatch::Http::UploadedFile:0x00000005684ac0 @original_filename="US-wp6.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"US-wp6.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1f3cqq3>>]}, "album_id"=>"1", "photodate"=>"2012 Dec 03", "button"=>""}
+2012-12-03T21:46:43+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:43+00:00 app[web.1]: Command :: convert '/tmp/US-wp120121203-2-6bp6di.jpg[0]' -auto-orient -resize "600x400>" '/tmp/US-wp120121203-2-6bp6di20121203-2-1cryng'
+2012-12-03T21:46:50+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp120121203-2-6bp6di20121203-2-1cryng'
+2012-12-03T21:46:50+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:50+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:50+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:50+00:00 app[web.1]: Command :: convert '/tmp/US-wp120121203-2-6bp6di.jpg[0]' -auto-orient -resize "240x160" '/tmp/US-wp120121203-2-6bp6di20121203-2-1l2c57n'
+2012-12-03T21:46:51+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp120121203-2-6bp6di20121203-2-1l2c57n'
+2012-12-03T21:46:51+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:51+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:51+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp120121203-2-6bp6di.jpg[0]'
+2012-12-03T21:46:51+00:00 app[web.1]: Command :: convert '/tmp/US-wp120121203-2-6bp6di.jpg[0]' -auto-orient -resize "120x80" '/tmp/US-wp120121203-2-6bp6di20121203-2-13hry05'
+2012-12-03T21:46:52+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp120121203-2-6bp6di20121203-2-13hry05'
+2012-12-03T21:46:52+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:46:52+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:53+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:53+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:53+00:00 app[web
+.1]: Command :: convert '/tmp/US-wp220121203-2-33tgak.jpg[0]' -auto-orient -resize "600x400>" '/tmp/US-wp220121203-2-33tgak20121203-2-15mdu86'
+2012-12-03T21:46:56+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp220121203-2-33tgak20121203-2-15mdu86'
+2012-12-03T21:46:56+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:56+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:56+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:56+00:00 app[web.1]: Command :: convert '/tmp/US-wp220121203-2-33tgak.jpg[0]' -auto-orient -resize "240x160" '/tmp/US-wp220121203-2-33tgak20121203-2-aeisfv'
+2012-12-03T21:46:57+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp220121203-2-33tgak20121203-2-aeisfv'
+2012-12-03T21:46:57+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:57+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:57+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp220121203-2-33tgak.jpg[0]'
+2012-12-03T21:46:57+00:00 app[web.1]: Command :: convert '/tmp/US-wp220121203-2-33tgak.jpg[0]' -auto-orient -resize "120x80" '/tmp/US-wp220121203-2-33tgak20121203-2-5o9gnk'
+2012-12-03T21:46:58+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp220121203-2-33tgak20121203-2-5o9gnk'
+2012-12-03T21:46:58+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:46:58+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:46:58+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:46:58+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:46:58+00:00 app[web.1]: Command :: convert '/tmp/US-wp320121203-2-xyfbdc.jpg[0]' -auto-orient -resize "600x400>" '/tmp/US-wp320121203-2-xyfbdc20121203-2-1jue1ck'
+2012-12-03T21:46:59+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp320121203-2-xyfbdc20121203-2-1jue1ck'
+2012-12-03T21:46:59+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:46:59+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:47:00+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:47:00+00:00 app[web.1]: Command :: convert '/tmp/US-wp320121203-2-xyfbdc.jpg[0]' -auto-orient -resize "240x160" '/tmp/US-wp320121203-2-xyfbdc20121203-2-ou9sqb'
+2012-12-03T21:47:00+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp320121203-2-xyfbdc20121203-2-ou9sqb'
+2012-12-03T21:47:00+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:47:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:47:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp320121203-2-xyfbdc.jpg[0]'
+2012-12-03T21:47:01+00:00 app[web.1]: Command :: convert '/tmp/US-wp320121203-2-xyfbdc.jpg[0]' -auto-orient -resize "120x80" '/tmp/US-wp320121203-2-xyfbdc20121203-2-86n81i'
+2012-12-03T21:47:03+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp320121203-2-xyfbdc20121203-2-86n81i'
+2012-12-03T21:47:03+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:47:04+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:04+00:00 app[web.1]: Command :: convert '/tmp/US-wp420121203-2-1yov260.jpg[0]' -auto-orient -resize "600x400>" '/tmp/US-wp420121203-2-1yov26020121203-2-15guw1t'
+2012-12-03T21:47:05+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp420121203-2-1yov26020121203-2-15guw1t'
+2012-12-03T21:47:05+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:06+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:06+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:06+00:00 app[web.1]: Command :: convert '/tmp/US-wp420121203-2-1yov260.jpg[0]' -auto-orient -resize "240x160" '/tmp/US-wp420121203-2-1yov26020121203-2-bzxa7q'
+2012-12-03T21:47:07+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp420121203-2-1yov26020121203-2-bzxa7q'
+2012-12-03T21:47:07+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:07+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:07+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp420121203-2-1yov260.jpg[0]'
+2012-12-03T21:47:07+00:00 app[web.1]: Command :: convert '/tmp/US-wp420121203-2-1yov260.jpg[0]' -auto-orient -resize "120x80" '/tmp/US-wp420121203-2-1yov26020121203-2-zhnm45'
+2012-12-03T21:47:07+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp420121203-2-1yov26020121203-2-zhnm45'
+2012-12-03T21:47:07+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:47:08+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:08+00:00 app[web.1]: Command :: convert '/tmp/US-wp520121203-2-xs0uy6.jpg[0]' -auto-orient -resize "600x400>" '/tmp/US-wp520121203-2-xs0uy620121203-2-1ymhtp6'
+2012-12-03T21:47:09+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp520121203-2-xs0uy620121203-2-1ymhtp6'
+2012-12-03T21:47:09+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:09+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:09+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:09+00:00 app[web.1]: Command :: convert '/tmp/US-wp520121203-2-xs0uy6.jpg[0]' -auto-orient -resize "240x160" '/tmp/US-wp520121203-2-xs0uy620121203-2-1j4qalk'
+2012-12-03T21:47:10+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp520121203-2-xs0uy620121203-2-1j4qalk'
+2012-12-03T21:47:10+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:10+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:10+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp520121203-2-xs0uy6.jpg[0]'
+2012-12-03T21:47:10+00:00 app[web.1]: Command :: convert '/tmp/US-wp520121203-2-xs0uy6.jpg[0]' -auto-orient -resize "120x80" '/tmp/US-wp520121203-2-xs0uy620121203-2-pg0dpd'
+2012-12-03T21:47:11+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp520121203-2-xs0uy620121203-2-pg0dpd'
+2012-12-03T21:47:11+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:47:11+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:11+00:00 app[web.1]: Command :: convert '/tmp/US-wp620121203-2-4c9asa.jpg[0]' -auto-orient -resize "600x400>" '/tmp/US-wp620121203-2-4c9asa20121203-2-6onlvk'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp620121203-2-4c9asa20121203-2-6onlvk'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: convert '/tmp/US-wp620121203-2-4c9asa.jpg[0]' -auto-orient -resize "240x160" '/tmp/US-wp620121203-2-4c9asa20121203-2-1ix6zn'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp620121203-2-4c9asa20121203-2-1ix6zn'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/US-wp620121203-2-4c9asa.jpg[0]'
+2012-12-03T21:47:12+00:00 app[web.1]: Command :: convert '/tmp/US-wp620121203-2-4c9asa.jpg[0]' -auto-orient -resize "120x80" '/tmp/US-wp620121203-2-4c9asa20121203-2-1rhu226'
+2012-12-03T21:47:13+00:00 app[web.1]: Command :: file -b --mime '/tmp/US-wp620121203-2-4c9asa20121203-2-1rhu226'
+2012-12-03T21:47:13+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:47:13+00:00 app[web.1]: Completed 200 OK in 30142ms (Views: 17.1ms | ActiveRecord: 257.1ms)
+2012-12-03T21:47:13+00:00 app[web.1]:   Rendered upload/upload_photos.html.erb within layouts/application (20.4ms)
+2012-12-03T21:47:13+00:00 heroku[router]: at=info method=GET path=/favicon.ico host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=4ms service=5ms status=304 bytes=0
+2012-12-03T21:47:20+00:00 app[web.1]: Started GET "/photos" for 167.68.114.5 at 2012-12-03 21:47:20 +0000
+2012-12-03T21:47:20+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:47:20+00:00 app[web.1]: Completed 200 OK in 23ms (Views: 20.0ms | ActiveRecord: 1.6ms)
+2012-12-03T21:47:20+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (18.6ms)
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/assets/application-33323dafbbdf7842324c6cceb2cc2ee3.js host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=4ms status=304 bytes=0
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=5ms status=200 bytes=23936
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=2ms connect=7ms service=5ms status=304 bytes=0
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=200 bytes=28954
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/thumb/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=8ms status=200 bytes=27936
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=6ms service=8ms status=200 bytes=23370
+2012-12-03T21:47:20+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/006/thumb/US-wp5.jpg?1354571228 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=31ms connect=49ms service=34ms status=200 bytes=29480
+2012-12-03T21:47:23+00:00 app[web.1]: Started GET "/photos/1" for 167.68.114.5 at 2012-12-03 21:47:23 +0000
+2012-12-03T21:47:23+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:47:23+00:00 app[web.1]:   Parameters: {"id"=>"1"}
+2012-12-03T21:47:23+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (4.7ms)
+2012-12-03T21:47:23+00:00 app[web.1]: Completed 200 OK in 8ms (Views: 6.1ms | ActiveRecord: 1.2ms)
+2012-12-03T21:47:23+00:00 heroku[router]: at=info method=GET path=/photos/1 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=23ms status=200 bytes=1868
+2012-12-03T21:47:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/small/Ka
+wasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=22ms status=200 bytes=9853
+2012-12-03T21:47:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/original/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=23ms status=200 bytes=143116
+2012-12-03T21:47:23+00:00 heroku[router]: at=info method=GET path=/assets/photos-3567ccc89f3411bab47980e8029a5dc3.js host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=20ms status=200 bytes=64
+2012-12-03T21:47:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/medium/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=3ms connect=8ms service=11ms status=200 bytes=44702
+2012-12-03T21:47:26+00:00 heroku[router]: at=info method=GET path=/photos/3 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=19ms status=200 bytes=1594
+2012-12-03T21:47:26+00:00 app[web.1]: Started GET "/photos/3" for 167.68.114.5 at 2012-12-03 21:47:26 +0000
+2012-12-03T21:47:26+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (7.6ms)
+2012-12-03T21:47:26+00:00 app[web.1]: Completed 200 OK in 11ms (Views: 9.2ms | ActiveRecord: 1.1ms)
+2012-12-03T21:47:26+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:47:26+00:00 app[web.1]:   Parameters: {"id"=>"3"}
+2012-12-03T21:47:26+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=6ms status=304 bytes=0
+2012-12-03T21:47:26+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/medium/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=18ms status=200 bytes=145693
+2012-12-03T21:47:26+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/small/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=13ms status=200 bytes=43894
+2012-12-03T21:47:26+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/original/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=5ms service=76ms status=200 bytes=787613
+2012-12-03T21:47:31+00:00 app[web.1]: Started GET "/photos/upload" for 167.68.114.5 at 2012-12-03 21:47:31 +0000
+2012-12-03T21:47:31+00:00 app[web.1]: Processing by UploadController#index as HTML
+2012-12-03T21:47:31+00:00 app[web.1]:   Rendered upload/index.html.erb within layouts/application (9.3ms)
+2012-12-03T21:47:31+00:00 app[web.1]: Completed 200 OK in 11ms (Views: 8.9ms | ActiveRecord: 1.5ms)
+2012-12-03T21:47:31+00:00 app[web.1]:   Rendered albums/_form.html.erb (2.5ms)
+2012-12-03T21:47:31+00:00 heroku[router]: at=info method=GET path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=23ms status=200 bytes=5180
+2012-12-03T21:47:47+00:00 app[web.1]: Processing by UploadController#upload_photos as HTML
+2012-12-03T21:47:47+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"c5NAIRlyqx1A6VEthuQwA6W0+/KIlHVuYuKnkuM4g4Q=", "image"=>{"asset"=>[#<ActionDispatch::Http::UploadedFile:0x000000055ad368 @original_filename="GB-wp1.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"GB-wp1.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-rqeb9o>>, #<ActionDispatch::Http::UploadedFile:0x000000055ad2f0 @original_filename="GB-wp2.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"GB-wp2.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-110om2d>>]}, "album_id"=>"-1", "photodate"=>"2012 Dec 03", "button"=>""}
+2012-12-03T21:47:47+00:00 app[web.1]: Started POST "/photos/upload" for 167.68.114.5 at 2012-12-03 21:47:47 +0000
+2012-12-03T21:47:47+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:47+00:00 app[web.1]: Command :: convert '/tmp/GB-wp120121203-2-7eothn.jpg[0]' -auto-orient -resize "600x400>" '/tmp/GB-wp120121203-2-7eothn20121203-2-nxkekx'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: file -b --mime '/tmp/GB-wp120121203-2-7eothn20121203-2-nxkekx'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: convert '/tmp/GB-wp120121203-2-7eothn.jpg[0]' -auto-orient -resize "240x160" '/tmp/GB-wp120121203-2-7eothn20121203-2-29khql'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: file -b --mime '/tmp/GB-wp120121203-2-7eothn20121203-2-29khql'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp120121203-2-7eothn.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: convert '/tmp/GB-wp120121203-2-7eothn.jpg[0]' -auto-orient -resize "120x80" '/tmp/GB-wp120121203-2-7eothn20121203-2-12nzpwt'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: file -b --mime '/tmp/GB-wp120121203-2-7eothn20121203-2-12nzpwt'
+2012-12-03T21:47:48+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:48+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: convert '/tmp/GB-wp220121203-2-n5tmph.jpg[0]' -auto-orient -resize "600x400>" '/tmp/GB-wp220121203-2-n5tmph20121203-2-aiuu5l'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: file -b --mime '/tmp/GB-wp220121203-2-n5tmph20121203-2-aiuu5l'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: convert '/tmp/GB-wp220121203-2-n5tmph.jpg[0]' -auto-orient -resize "240x160" '/tmp/GB-wp220121203-2-n5tmph20121203-2-1ajs380'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: file -b --mime '/tmp/GB-wp220121203-2-n5tmph20121203-2-1ajs380'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: identify -format %m '/tmp/GB-wp220121203-2-n5tmph.jpg[0]'
+2012-12-03T21:47:49+00:00 app[web.1]: Command :: convert '/tmp/GB-wp220121203-2-n5tmph.jpg[0]' -auto-orient -resize "120x80" '/tmp/GB-wp220121203-2-n5tmph20121203-2-1esxv8h'
+2012-12-03T21:47:50+00:00 app[web.1]: Command :: file -b --mime '/tmp/GB-wp220121203-2-n5tmph20121203-2-1esxv8h'
+2012-12-03T21:47:50+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:47:50+00:00 app[web.1]:   Rendered upload/upload_photos.html.erb within layouts/application (16.0ms)
+2012-12-03T21:47:50+00:00 app[web.1]: Completed 200 OK in 2439ms (Views: 12.0ms | ActiveRecord: 27.8ms)
+2012-12-03T21:47:50+00:00 heroku[router]: at=info method=POST path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=3151ms status=200 bytes=1156
+2012-12-03T21:47:50+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/008/thumb/GB-wp1.jpg?1354571267 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=7ms status=200 bytes=19908
+2012-12-03T21:47:50+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=200 bytes=25064
+2012-12-03T21:47:53+00:00 app[web.1]: Started GET "/photos" for 167.68.114.5 at 2012-12-03 21:47:53 +0000
+2012-12-03T21:47:53+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:47:53+00:00 app[web.1]: Completed 200 OK in 24ms (Views: 21.4ms | ActiveRecord: 1.3ms)
+2012-12-03T21:47:53+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (19.9ms)
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=36ms status=200 bytes=7576
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=5ms status=304 bytes=0
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=304 bytes=0
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/006/thumb/US-wp5.jpg?1354571228 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=14ms status=304 bytes=0
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/thumb/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=13ms status=304 bytes=0
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=80ms status=304 bytes=0
+2012-12-03T21:47:53+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/008/thumb/GB-wp1.jpg?1354571267 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=17ms status=304 bytes=0
+2012-12-03T21:48:10+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-03 21:48:10 +0000
+2012-12-03T21:48:10+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:48:10+00:00 app[web.1]: Completed 200 OK in 24ms (Views: 21.1ms | ActiveRecord: 1.4ms)
+2012-12-03T21:48:10+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (19.7ms)
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/assets/application-33323dafbbdf7842324c6cceb2cc2ee3.js host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=304 bytes=0
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/006/thumb/US-wp5.jpg?1354571228 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=200 bytes=29480
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=14ms status=200 bytes=28954
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=10ms status=200 by
+tes=23936
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/005/thumb/US-wp4.jpg?1354571223 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=8ms status=200 bytes=23508
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/008/thumb/GB-wp1.jpg?1354571267 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=5ms service=13ms status=200 bytes=19908
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=1ms connect=3ms service=8ms status=200 bytes=25064
+2012-12-03T21:48:10+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:48:17+00:00 heroku[router]: at=info method=GET path=/assets/application-33323dafbbdf7842324c6cceb2cc2ee3.js host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=304 bytes=0
+2012-12-03T21:48:17+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/medium/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=4ms status=304 bytes=0
+2012-12-03T21:48:17+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/small/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=6ms service=10ms status=304 bytes=0
+2012-12-03T21:48:17+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/original/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=8ms status=304 bytes=0
+2012-12-03T21:48:17+00:00 heroku[router]: at=info method=GET path=/favicon.ico host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=3ms service=26ms status=304 bytes=0
+2012-12-03T21:48:17+00:00 heroku[router]: at=info method=GET path=/photos/1 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=2ms connect=2ms service=27ms status=200 bytes=1868
+2012-12-03T21:48:18+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/original/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=304 bytes=0
+2012-12-03T21:48:18+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/medium/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=8ms status=304 bytes=0
+2012-12-03T21:48:18+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=7ms status=304 bytes=0
+2012-12-03T21:48:19+00:00 app[web.1]: Started GET "/photos/1" for 167.68.114.5 at 2012-12-03 21:48:17 +0000
+2012-12-03T21:48:19+00:00 app[web.1]:   Parameters: {"id"=>"1"}
+2012-12-03T21:48:19+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:48:19+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (3.8ms)
+2012-12-03T21:48:19+00:00 app[web.1]: Completed 200 OK in 7ms (Views: 5.2ms | ActiveRecord: 1.2ms)
+2012-12-03T21:48:19+00:00 app[web.1]: Completed 200 OK in 15ms (Views: 9.7ms | ActiveRecord: 3.3ms)
+2012-12-03T21:48:19+00:00 app[web.1]:   Parameters: {"id"=>"1"}
+2012-12-03T21:48:19+00:00 app[web.1]: Started GET "/photos/1" for 163.231.6.67 at 2012-12-03 21:48:17 +0000
+2012-12-03T21:48:19+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:48:19+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (5.5ms)
+2012-12-03T21:48:23+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:48:23+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-03 21:48:23 +0000
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=30ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (16.2ms)
+2012-12-03T21:48:23+00:00 app[web.1]: Completed 200 OK in 23ms (Views: 17.9ms | ActiveRecord: 1.2ms)
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/008/thumb/GB-wp1.jpg?1354571267 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=53ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/thumb/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=59ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/005/thumb/US-wp4.jpg?1354571223 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=66ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=61ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=69ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=4ms service=74ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=53ms status=304 bytes=0
+2012-12-03T21:48:23+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=8ms status=304 bytes=0
+2012-12-03T21:48:31+00:00 app[web.1]: Started GET "/photos/upload" for 163.231.6.67 at 2012-12-03 21:48:31 +0000
+2012-12-03T21:48:31+00:00 app[web.1]: Processing by UploadController#index as HTML
+2012-12-03T21:48:31+00:00 app[web.1]:   Rendered albums/_form.html.erb (2.4ms)
+2012-12-03T21:48:31+00:00 app[web.1]:   Rendered upload/index.html.erb within layouts/application (12.6ms)
+2012-12-03T21:48:31+00:00 app[web.1]: Completed 200 OK in 15ms (Views: 8.6ms | ActiveRecord: 5.2ms)
+2012-12-03T21:48:31+00:00 heroku[router]: at=info method=GET path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=28ms status=200 bytes=5180
+2012-12-03T21:48:38+00:00 app[web.1]: Started GET "/photos/7" for 167.68.114.5 at 2012-12-03 21:48:38 +0000
+2012-12-03T21:48:38+00:00 app[web.1]:   Parameters: {"id"=>"7"}
+2012-12-03T21:48:38+00:00 heroku[router]: at=info method=GET path=/photos/7 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=3ms service=17ms status=200 bytes=1594
+2012-12-03T21:48:38+00:00 app[web.1]: Completed 200 OK in 7ms (Views: 4.8ms | ActiveRecord: 1.1ms)
+2012-12-03T21:48:38+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (3.7ms)
+2012-12-03T21:48:38+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:48:38+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/small/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms 
+service=12ms status=200 bytes=43422
+2012-12-03T21:48:38+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/thumb/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=1ms connect=5ms service=7ms status=304 bytes=0
+2012-12-03T21:48:38+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/original/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=37ms status=200 bytes=696563
+2012-12-03T21:48:38+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/medium/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=71ms status=200 bytes=145537
+2012-12-03T21:48:44+00:00 app[web.1]: Started GET "/albums" for 167.68.114.5 at 2012-12-03 21:48:44 +0000
+2012-12-03T21:48:44+00:00 heroku[router]: at=info method=GET path=/albums host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=14ms status=200 bytes=2241
+2012-12-03T21:48:44+00:00 app[web.1]: Processing by AlbumsController#index as HTML
+2012-12-03T21:48:44+00:00 app[web.1]:   Rendered albums/index.html.erb within layouts/application (1.7ms)
+2012-12-03T21:48:44+00:00 app[web.1]: Completed 200 OK in 5ms (Views: 2.8ms | ActiveRecord: 1.1ms)
+2012-12-03T21:48:44+00:00 app[web.1]: Started GET "/albums" for 167.68.114.5 at 2012-12-03 21:48:44 +0000
+2012-12-03T21:48:44+00:00 app[web.1]: Completed 200 OK in 4ms (Views: 2.4ms | ActiveRecord: 1.1ms)
+2012-12-03T21:48:44+00:00 app[web.1]:   Rendered albums/index.html.erb within layouts/application (1.4ms)
+2012-12-03T21:48:44+00:00 app[web.1]: Processing by AlbumsController#index as HTML
+2012-12-03T21:48:44+00:00 heroku[router]: at=info method=GET path=/albums host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=11ms status=200 bytes=2241
+2012-12-03T21:48:46+00:00 app[web.1]: Processing by AlbumsController#show as HTML
+2012-12-03T21:48:46+00:00 app[web.1]:   Parameters: {"id"=>"1"}
+2012-12-03T21:48:46+00:00 app[web.1]: Started GET "/albums/1" for 167.68.114.5 at 2012-12-03 21:48:46 +0000
+2012-12-03T21:48:46+00:00 app[web.1]:   Rendered albums/show.html.erb within layouts/application (130.5ms)
+2012-12-03T21:48:46+00:00 app[web.1]: Completed 200 OK in 135ms (Views: 130.4ms | ActiveRecord: 3.7ms)
+2012-12-03T21:48:46+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/005/thumb/US-wp4.jpg?1354571223 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=10ms status=304 bytes=0
+2012-12-03T21:48:46+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=3ms service=12ms status=304 bytes=0
+2012-12-03T21:48:46+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/006/thumb/US-wp5.jpg?1354571228 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=17ms status=304 bytes=0
+2012-12-03T21:48:46+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=5ms status=304 bytes=0
+2012-12-03T21:48:51+00:00 app[web.1]: Started GET "/photos" for 167.68.114.5 at 2012-12-03 21:48:51 +0000
+2012-12-03T21:48:52+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:48:52+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (16.3ms)
+2012-12-03T21:48:52+00:00 app[web.1]: Completed 200 OK in 20ms (Views: 17.6ms | ActiveRecord: 1.3ms)
+2012-12-03T21:48:52+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=10ms status=304 bytes=0
+2012-12-03T21:48:52+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/008/thumb/GB-wp1.jpg?1354571267 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=18ms status=304 bytes=0
+2012-12-03T21:48:52+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=27ms status=304 bytes=0
+2012-12-03T21:48:52+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=8ms status=304 bytes=0
+2012-12-03T21:48:53+00:00 app[web.1]: Started GET "/about" for 167.68.114.5 at 2012-12-03 21:48:53 +0000
+2012-12-03T21:48:53+00:00 app[web.1]:   Rendered pages/about.html.erb within layouts/application (0.0ms)
+2012-12-03T21:48:53+00:00 app[web.1]: Processing by PagesController#about as HTML
+2012-12-03T21:48:53+00:00 app[web.1]: Completed 200 OK in 1ms (Views: 1.2ms | ActiveRecord: 0.0ms)
+2012-12-03T21:48:53+00:00 heroku[router]: at=info method=GET path=/about host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=11ms status=304 bytes=0
+2012-12-03T21:48:54+00:00 app[web.1]: Processing by PagesController#index as HTML
+2012-12-03T21:48:54+00:00 app[web.1]:   Rendered pages/index.html.erb within layouts/application (0.0ms)
+2012-12-03T21:48:54+00:00 app[web.1]: Completed 200 OK in 1ms (Views: 1.0ms | ActiveRecord: 0.0ms)
+2012-12-03T21:48:54+00:00 app[web.1]: Started GET "/" for 167.68.114.5 at 2012-12-03 21:48:54 +0000
+2012-12-03T21:48:54+00:00 heroku[router]: at=info method=GET path=/ host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=12ms status=200 bytes=954
+2012-12-03T21:48:54+00:00 app[web.1]: Started POST "/albums" for 163.231.6.67 at 2012-12-03 21:48:54 +0000
+2012-12-03T21:48:54+00:00 app[web.1]: Processing by AlbumsController#create as JS
+2012-12-03T21:48:54+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"4NcQ4HMAJAM4luHgjw9XiazZbh99ewCyuZABHiAejXU=", "taken_at"=>"2012 Dec 03", "album"=>{"title"=>"John's backgrounds", "shortdesc"=>"", "longdesc"=>""}, "commit"=>"Create Album"}
+2012-12-03T21:48:54+00:00 app[web.1]: Completed 200 OK in 14ms (Views: 1.5ms | ActiveRecord: 9.9ms)
+2012-12-03T21:48:54+00:00 heroku[router]: at=info method=POST path=/albums host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=26ms status=200 bytes=366
+2012-12-03T21:48:54+00:00 app[web.1]:   Rendered albums/create.js.erb (4.1ms)
+2012-12-03T21:48:54+00:00 app[web.1]: Started GET "/about" for 167.68.114.5 at 2012-12-03 21:48:54 +0000
+2012-12-03T21:48:54+00:00 app[web.1]: Processing by PagesController#about as HTML
+2012-12-03T21:48:54+00:00 app[web.1]: Completed 200 OK in 1ms (Views: 1.1ms | ActiveRecord: 0.0ms)
+2012-12-03T21:48:54+00:00 app[web.1]:   Rendered pages/about.html.erb within layouts/application (0.0ms)
+2012-12-03T21:48:54+00:00 heroku[router]: at=info method=GET path=/about host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=8ms status=304 bytes=0
+2012-12-03T21:48:55+00:00 app[web.1]: Started GET "/photos" for 167.68.114.5 at 2012-12-03 21:48:55 +0000
+2012-12-03T21:48:55+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:48:55+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (15.9ms)
+2012-12-03T21:48:55+00:00 app[web.1]: Completed 200 OK in 20ms (Views: 17.8ms | ActiveRecord: 1.3ms)
+2012-12-03T21:48:55+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=27ms status=304 bytes=0
+2012-12-03T21:48:57+00:00 app[web.1]: Started GET "/" for 167.68.114.5 at 2012-12-03 21:48:57 +0000
+2012-12-03T21:48:57+00:00 app[web.1]: Processing by PagesController#index as HTML
+2012-12-03T21:48:57+00:00 app[web.1]:   Rendered pages/index.html.erb within layouts/application (0.0ms)
+2012-12-03T21:48:57+00:00 app[web.1]: Completed 200 OK in 2ms (Views: 1.8ms | ActiveRecord: 0.0ms)
+2012-12-03T21:48:57+00:00 heroku[router]: at=info method=GET path=/ host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=2ms service=9ms status=304 bytes=0
+2012-12-03T21:48:58+00:00 app[web.1]: Processing by PagesController#about as HTML
+2012-12-03T21:48:58+00:00 app[web.1]:   Rendered pages/about.html.erb within layouts/application (0.0ms)
+2012-12-03T21:48:58+00:00 app[web.1]: Completed 200 OK in 1ms (Views: 1.2ms | ActiveRecord: 0.0ms)
+2012-12-03T21:48:58+00:00 app[web.1]: Started GET "/about" for 167.68.114.5 at 2012-12-03 21:48:58 +0000
+2012-12-03T21:48:59+00:00 app[web.1]: Started GET "/photos" for 167.68.114.5 at 2012-12-03 21:48:59 +0000
+2012-12-03T21:48:59+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:48:59+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=4ms service=75ms status=304 bytes=0
+2012-12-03T21:48:59+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (58.3ms)
+2012-12-03T21:48:59+00:00 app[web.1]: Completed 200 OK in 64ms (Views: 61.4ms | ActiveRecord: 1.3ms)
+2012-12-03T21:48:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=14ms status=304 bytes=0
+2012-12-03T21:48:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/005/thumb/US-wp4.jpg?1354571223 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=1ms service=53ms status=304 bytes=0
+2012-12-03T21:48:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=3ms service=52ms status=304 bytes=0
+2012-12-03T21:48:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=67ms status=304 bytes=0
+2012-12-03T21:48:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=167.68.114.5 dyno=web.1 queue=0 wait=0ms connect=0ms service=12ms status=304 bytes=0
+2012-12-03T21:49:01+00:00 app[web.1]: Started POST "/photos/upload" for 163.231.6.67 at 2012-12-03 21:49:01 +0000
+2012-12-03T21:49:01+00:00 app[web.1]: Processing by UploadController#upload_photos as HTML
+2012-12-03T21:49:01+00:00 app[web.1]:   Parameters: {"utf8"=>"✓", "authenticity_token"=>"4NcQ4HMAJAM4luHgjw9XiazZbh99ewCyuZABHiAejXU=", "image"=>{"asset"=>[#<ActionDispatch::Http::UploadedFile:0x0000000566c3f8 @original_filename="1680x1050_medic.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"1680x1050_medic.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-7amh7j>>, #<ActionDispatch::Http::UploadedFile:0x0000000566c330 @original_filename="1920x1080_2fix.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"1920x108
+0_2fix.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1mlg7mn>>, #<ActionDispatch::Http::UploadedFile:0x0000000566c290 @original_filename="Black_team.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Black_team.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMu
+2012-12-03T21:49:01+00:00 app[web.1]: ltipart20121203-2-1bx9pzx>>, #<ActionDispatch::Http::UploadedFile:0x000000056680f0 @original_filename="Builders_league_united.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Builders_league_united.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1efs30x>>, #<ActionDispatch::Http::UploadedFile:0x00000005668078 @original_filename="EngineerBluprints.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"EngineerBluprints.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-8yr68j>>, #<ActionDispatch::Http::UploadedFile:0x00000005667f88 @original_filename="HeavyTaunt.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"HeavyTaunt.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1krimnx>>, #<ActionDispatch::Http::UploadedFile:0x000
+2012-12-03T21:49:01+00:00 app[web.1]: 00005667f10 @original_filename="Kawasaki_Z1000_2010_27_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_27_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-bn76eu>>, #<ActionDispatch::Http::UploadedFile:0x00000005667e98 @original_filename="Kawasaki_Z1000_2010_32_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_32_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-waooso>>, #<ActionDispatch::Http::UploadedFile:0x00000005667da8 @original_filename="Kawasaki_Z1000_2010_33_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_33_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-jw3ch8>>, #<ActionDispatch::Htt
+2012-12-03T21:49:01+00:00 app[web.1]: p::UploadedFile:0x00000005667c68 @original_filename="Kawasaki_Z1000_2010_34_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_34_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-19wlx72>>, #<ActionDispatch::Http::UploadedFile:0x00000005667b00 @original_filename="Kawasaki_Z1000_2010_35_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_35_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1hsrzpn>>, #<ActionDispatch::Http::UploadedFile:0x00000005667a88 @original_filename="Kawasaki_Z1000_2010_36_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_36_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1yvg30g>
+2012-12-03T21:49:01+00:00 app[web.1]: >, #<ActionDispatch::Http::UploadedFile:0x00000005667a10 @original_filename="Kawasaki_Z1000_2010_40_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_40_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-qzrlon>>, #<ActionDispatch::Http::UploadedFile:0x00000005667998 @original_filename="Kawasaki_Z1000_2010_41_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_41_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1i51k6x>>, #<ActionDispatch::Http::UploadedFile:0x000000056676a0 @original_filename="Kawasaki_Z1000_2010_45_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Kawasaki_Z1000_2010_45_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMulti
+2012-12-03T21:49:01+00:00 app[web.1]: part20121203-2-qs3urp>>, #<ActionDispatch::Http::UploadedFile:0x000000056675d8 @original_filename="monkeynautics_wallpaper.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"monkeynautics_wallpaper.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1w1gepi>>, #<ActionDispatch::Http::UploadedFile:0x00000005667560 @original_filename="Reliable_excavation_demolition.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Reliable_excavation_demolition.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-2wglnm>>, #<ActionDispatch::Http::UploadedFile:0x000000056674c0 @original_filename="Toyota_GT_86_2013_01_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_01_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart
+2012-12-03T21:49:01+00:00 app[web.1]: kMultipart20121203-2-mh1r3l>>, #<ActionDispatch::Http::UploadedFile:0x00000005667060 @original_filename="Toyota_GT_86_2013_07_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_07_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-1x8vt7>>, #<ActionDispatch::Http::UploadedFile:0x00000005666fe8 @original_filename="Toyota_GT_86_2013_10_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_10_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-sc449d>>, #<ActionDispatch::Http::UploadedFile:0x00000005666f48 @original_filename="Toyota_GT_86_2013_11_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_11_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File
+2012-12-03T21:49:01+00:00 app[web.1]: 20121203-2-1fv7k61>>, #<ActionDispatch::Http::UploadedFile:0x00000005667448 @original_filename="Toyota_GT_86_2013_03_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_03_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-xh8tpn>>, #<ActionDispatch::Http::UploadedFile:0x000000056673a8 @original_filename="Toyota_GT_86_2013_04_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_04_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-yy7c24>>, #<ActionDispatch::Http::UploadedFile:0x000000056671c8 @original_filename="Toyota_GT_86_2013_05_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_05_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/Rac
+2012-12-03T21:49:01+00:00 app[web.1]: :/tmp/RackMultipart20121203-2-1neesnk>>, #<ActionDispatch::Http::UploadedFile:0x00000005666d18 @original_filename="Toyota_GT_86_2013_12_1680x1050.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_GT_86_2013_12_1680x1050.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-ucf0j8>>, #<ActionDispatch::Http::UploadedFile:0x00000005666bd8 @original_filename="Toyota_Scion_FR-S_2013_03_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_03_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-pga5yg>>, #<ActionDispatch::Http::UploadedFile:0x00000005666a48 @original_filename="Toyota_Scion_FR-S_2013_04_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_04_2560x1600.jpg\"\r\nContent-Type: ima
+2012-12-03T21:49:01+00:00 app[web.1]: ge/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-5nji0r>>, #<ActionDispatch::Http::UploadedFile:0x000000056669d0 @original_filename="Toyota_Scion_FR-S_2013_05_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_05_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-dsbe77>>, #<ActionDispatch::Http::UploadedFile:0x00000005666930 @original_filename="Toyota_Scion_FR-S_2013_06_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_06_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-925apn>>, #<ActionDispatch::Http::UploadedFile:0x000000056668b8 @original_filename="Toyota_Scion_FR-S_2013_07_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_
+2012-12-03T21:49:01+00:00 app[web.1]: 07_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-d2waq5>>, #<ActionDispatch::Http::UploadedFile:0x00000005666840 @original_filename="Toyota_Scion_FR-S_2013_12_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_12_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-r35763>>, #<ActionDispatch::Http::UploadedFile:0x00000005666750 @original_filename="Toyota_Scion_FR-S_2013_13_2560x1600.jpg", @content_type="image/jpeg", @headers="Content-Disposition: form-data; name=\"image[asset][]\"; filename=\"Toyota_Scion_FR-S_2013_13_2560x1600.jpg\"\r\nContent-Type: image/jpeg\r\n", @tempfile=#<File:/tmp/RackMultipart20121203-2-8jh46z>>]}, "album_id"=>"2", "photodate"=>"2012 Dec 03", "button"=>""}
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: convert '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]' -auto-orient -resize "600x400>" '/tmp/1680x1050_medic20121203-2-1h4tii720121203-2-1w3xuuy'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: file -b --mime '/tmp/1680x1050_medic20121203-2-1h4tii720121203-2-1w3xuuy'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:01+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:02+00:00 app[web.1]: Command :: convert '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]' -auto-orient -resize "240x160" '/tmp/1680x1050_medic20121203-2-1h4tii720121203-2-16muqsx'
+2012-12-03T21:49:02+00:00 app[web.1]: Command :: file -b --mime '/tmp/1680x1050_medic20121203-2-1h4tii720121203-2-16muqsx'
+2012-12-03T21:49:02+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:02+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:02+00:00 app[web.1]: Command :: identify -format %m '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]'
+2012-12-03T21:49:02+00:00 app[web.1]: Command :: convert '/tmp/1680x1050_medic20121203-2-1h4tii7.jpg[0]' -auto-orient -resize "120x80" '/tmp/1680x1050_medic20121203-2-1h4tii720121203-2-1u11dcc'
+2012-12-03T21:49:03+00:00 app[web.1]: Command :: file -b --mime '/tmp/1680x1050_medic20121203-2-1h4tii720121203-2-1u11dcc'
+2012-12-03T21:49:03+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:03+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:03+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:03+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:03+00:00 app[web.1]: Command :: convert '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]' -auto-orient -resize "600x400>" '/tmp/1920x1080_2fix20121203-2-f7dnu320121203-2-nijqv'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: file -b --mime '/tmp/1920x1080_2fix20121203-2-f7dnu320121203-2-nijqv'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: convert '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]' -auto-orient -resize "240x160" '/tmp/1920x1080_2fix20121203-2-f7dnu320121203-2-145m7kg'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: file -b --mime '/tmp/1920x1080_2fix20121203-2-f7dnu320121203-2-145m7kg'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:04+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]'
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: convert '/tmp/1920x1080_2fix20121203-2-f7dnu3.jpg[0]' -auto-orient -resize "120x80" '/tmp/1920x1080_2fix20121203-2-f7dnu320121203-2-142ele7'
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: file -b --mime '/tmp/1920x1080_2fix20121203-2-f7dnu320121203-2-142ele7'
+2012-12-03T21:49:05+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:05+00:00 app[web.1]: Command :: convert '/tmp/Black_team20121203-2-vxjhzk.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Black_team20121203-2-vxjhzk20121203-2-77bw1f'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: file -b --mime '/tmp/Black_team20121203-2-vxjhzk20121203-2-77bw1f'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: convert '/tmp/Black_team20121203-2-vxjhzk.jpg[0]' -auto-orient -resize "240x160" '/tmp/Black_team20121203-2-vxjhzk20121203-2-18ceblz'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: file -b --mime '/tmp/Black_team20121203-2-vxjhzk20121203-2-18ceblz'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:06+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: identify -format %m '/tmp/Black_team20121203-2-vxjhzk.jpg[0]'
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: convert '/tmp/Black_team20121203-2-vxjhzk.jpg[0]' -auto-orient -resize "120x80" '/tmp/Black_team20121203-2-vxjhzk20121203-2-1a1o6zp'
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: file -b --mime '/tmp/Black_team20121203-2-vxjhzk20121203-2-1a1o6zp'
+2012-12-03T21:49:07+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:07+00:00 app[web.1]: Command :: convert '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Builders_league_united20121203-2-7hvbuy20121203-2-b9zv35'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: file -b --mime '/tmp/Builders_league_united20121203-2-7hvbuy20121203-2-b9zv35'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: convert '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]' -auto-orient -resize "240x160" '/tmp/Builders_league_united20121203-2-7hvbuy20121203-2-3apzql'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: file -b --mime '/tmp/Builders_league_united20121203-2-7hvbuy20121203-2-3apzql'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: identify -format %m '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]'
+2012-12-03T21:49:08+00:00 app[web.1]: Command :: convert '/tmp/Builders_league_united20121203-2-7hvbuy.jpg[0]' -auto-orient -resize "120x80" '/tmp/Builders_league_united20121203-2-7hvbuy20121203-2-79ieck'
+2012-12-03T21:49:09+00:00 app[web.1]: Command :: file -b --mime '/tmp/Builders_league_united20121203-2-7hvbuy20121203-2-79ieck'
+2012-12-03T21:49:09+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:09+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:09+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:09+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:09+00:00 app[web.1]: Command :: convert '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]' -auto-orient -resize "600x400>" '/tmp/EngineerBluprints20121203-2-oyhfla20121203-2-s0svp'
+2012-12-03T21:49:10+00:00 app[web.1]: Command :: file -b --mime '/tmp/EngineerBluprints20121203-2-oyhfla20121203-2-s0svp'
+2012-12-03T21:49:10+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:10+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:10+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:10+00:00 app[web.1]: Command :: convert '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]' -auto-orient -resize "240x160" '/tmp/EngineerBluprints20121203-2-oyhfla20121203-2-737he7'
+2012-12-03T21:49:11+00:00 app[web.1]: Command :: file -b --mime '/tmp/EngineerBluprints20121203-2-oyhfla20121203-2-737he7'
+2012-12-03T21:49:11+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:11+00:00 app[web.1]: Command :: identify -format %m '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]'
+2012-12-03T21:49:11+00:00 app[web.1]: Command :: convert '/tmp/EngineerBluprints20121203-2-oyhfla.jpg[0]' -auto-orient -resize "120x80" '/tmp/EngineerBluprints20121203-2-oyhfla20121203-2-11acyug'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: file -b --mime '/tmp/EngineerBluprints20121203-2-oyhfla20121203-2-11acyug'
+2012-12-03T21:49:12+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: convert '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]' -auto-orient -resize "600x400>" '/tmp/HeavyTaunt20121203-2-4cf7or20121203-2-igu43a'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: file -b --mime '/tmp/HeavyTaunt20121203-2-4cf7or20121203-2-igu43a'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:12+00:00 app[web.1]: Command :: convert '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]' -auto-orient -resize "240x160" '/tmp/HeavyTaunt20121203-2-4cf7or20121203-2-f2x3ci'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: file -b --mime '/tmp/HeavyTaunt20121203-2-4cf7or20121203-2-f2x3ci'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: identify -format %m '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: convert '/tmp/HeavyTaunt20121203-2-4cf7or.jpg[0]' -auto-orient -resize "120x80" '/tmp/HeavyTaunt20121203-2-4cf7or20121203-2-xob30k'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: file -b --mime '/tmp/HeavyTaunt20121203-2-4cf7or20121203-2-xob30k'
+2012-12-03T21:49:13+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:13+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu0120121203-2-14htntw'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu0120121203-2-14htntw'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu0120121203-2-1qkj5f8'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu0120121203-2-1qkj5f8'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu01.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu0120121203-2-51fwbk'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_27_1680x105020121203-2-16gdu0120121203-2-51fwbk'
+2012-12-03T21:49:14+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:14+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es20121203-2-4i1pdr'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es20121203-2-4i1pdr'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es20121203-2-1xtc1bi'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es20121203-2-1xtc1bi'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es20121203-2-t0emqd'
+2012-12-03T21:49:15+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_32_1680x105020121203-2-8ee5es20121203-2-t0emqd'
+2012-12-03T21:49:15+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u20121203-2-z0nk26'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u20121203-2-z0nk26'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u20121203-2-1q6sfxx'
+2012-12-
+03T21:49:16+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u20121203-2-1q6sfxx'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u20121203-2-17huswp'
+2012-12-03T21:49:16+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_33_1680x105020121203-2-gps56u20121203-2-17huswp'
+2012-12-03T21:49:17+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso20121203-2-1aqimlb'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso20121203-2-1aqimlb'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso20121203-2-1b4spkm'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso20121203-2-1b4spkm'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]'
+2012-12-03T21:49:17+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso20121203-2-1mf1twc'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_34_1680x105020121203-2-1hrmmso20121203-2-1mf1twc'
+2012-12-03T21:49:18+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo020121203-2-nlwyc7'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo020121203-2-nlwyc7'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo020121203-2-a1p2qn'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo020121203-2-a1p2qn'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]'
+2012-12-03T21:49:18+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo0.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo020121203-2-3y8m65'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_35_1680x105020121203-2-qloo020121203-2-3y8m65'
+2012-12-03T21:49:19+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h220121203-2-11a5dsq'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h220121203-2-11a5dsq'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h220121203-2-b6rwel'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h220121203-2-b6rwel'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:19+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h2.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h220121203-2-112yetv'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_36_1680x105020121203-2-uxb7h220121203-2-112yetv'
+2012-12-03T21:49:20+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r8420121203-2-1sfg1rj'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r8420121203-2-1sfg1rj'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r8420121203-2-6a7ubw'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r8420121203-2-6a7ubw'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:20+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r84.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r8420121203-2-1lta6cf'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_40_1680x105020121203-2-bw9r8420121203-2-1lta6cf'
+2012-12-03T21:49:21+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g20121203-2-1ittnwi'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g20121203-2-1ittnwi'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:21+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g20121203-2-l6hr62'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g20121203-2-l6hr62'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g20121203-2-cvl4d'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_41_1680x105020121203-2-1mmzx0g20121203-2-cvl4d'
+2012-12-03T21:49:22+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb20121203-2-d5fcia'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb20121203-2-d5fcia'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:22+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]' -auto-orient -resize "240x160" '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb20121203-2-1tpzlw8'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb20121203-2-1tpzlw8'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: convert '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb.jpg[0]' -auto-orient -resize "120x80" '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb20121203-2-124akb2'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: file -b --mime '/tmp/Kawasaki_Z1000_2010_45_1680x105020121203-2-u8lpmb20121203-2-124akb2'
+2012-12-03T21:49:23+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:23+00:00 app[web.1]: Command :: convert '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]' -auto-orient -resize "600x400>" '/tmp/monkeynautics_wallpaper20121203-2-1358km120121203-2-16ubo21'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: file -b --mime '/tmp/monkeynautics_wallpaper20121203-2-1358km120121203-2-16ubo21'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: convert '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]' -auto-orient -resize "240x160" '/tmp/monkeynautics_wallpaper20121203-2-1358km120121203-2-1c7seti'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: file -b --mime '/tmp/monkeynautics_wallpaper20121203-2-1358km120121203-2-1c7seti'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:24+00:00 app[web.1]: Command :: identify -format %m '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]'
+2012-12-03T21:49:25+00:00 app[web.1]: Command :: convert '/tmp/monkeynautics_wallpaper20121203-2-1358km1.jpg[0]' -auto-orient -resize "120x80" '/tmp/monkeynautics_wallpaper20121203-2-1358km120121203-2-stlsvd'
+2012-12-03T21:49:25+00:00 app[web.1]: Command :: file -b --mime '/tmp/monkeynautics_wallpaper20121203-2-1358km120121203-2-stlsvd'
+2012-12-03T21:49:25+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:25+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:25+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:25+00:00 app[web.1]: Command :: convert '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc20121203-2-1dzk83s'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: file -b --mime '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc20121203-2-1dzk83s'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: convert '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]' -auto-orient -resize "240x160" '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc20121203-2-1wx1dpb'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: file -b --mime '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc20121203-2-1wx1dpb'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:26+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: convert '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc.jpg[0]' -auto-orient -resize "120x80" '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc20121203-2-1b8ovt9'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: file -b --mime '/tmp/Reliable_excavation_demolition20121203-2-1rnx1fc20121203-2-1b8ovt9'
+2012-12-03T21:49:27+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys720121203-2-v20u0'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys720121203-2-v20u0'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:27+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys720121203-2-1k8zmzn'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys720121203-2-1k8zmzn'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys720121203-2-lbjhqp'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys7.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_01_1680x105020121203-2-t7lys720121203-2-lbjhqp'
+2012-12-03T21:49:28+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:28+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih20121203-2-dzp941'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih20121203-2-dzp941'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih20121203-2-1stgacg'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih20121203-2-1stgacg'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih20121203-2-mryxmk'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_03_1680x105020121203-2-1tehlih20121203-2-mryxmk'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:29+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp20121203-2-17e13x4'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp20121203-2-17e13x4'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp20121203-2-1o84gvv'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp20121203-2-1o84gvv'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp20121203-2-17bsho0'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_04_1680x105020121203-2-11b17kp20121203-2-17bsho0'
+2012-12-03T21:49:30+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:30+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q6920121203-2-1art5yx'
+2012-12-03T21:49:31+00:00 heroku[router]: at=error code=H12 desc="Request timeout" method=POST path=/photos/upload host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue= wait= connect= service=30000ms status=503 bytes=0
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q6920121203-2-1art5yx'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q6920121203-2-1f5vn3w'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q6920121203-2-1f5vn3w'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q69.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q6920121203-2-1mlsmll'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_05_1680x105020121203-2-1nn6q6920121203-2-1mlsmll'
+2012-12-03T21:49:31+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:31+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u20121203-2-1nmpikz'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u20121203-2-1nmpikz'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u20121203-2-rrlc5b'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u20121203-2-rrlc5b'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u20121203-2-1whcn0i'
+2012-12-03T21:49:32+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_07_1680x105020121203-2-17bvy0u20121203-2-1whcn0i'
+2012-12-03T21:49:33+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q20121203-2-1ucp521'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q20121203-2-1ucp521'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q20121203-2-mrtz5y'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q20121203-2-mrtz5y'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]'
+2012-12-03T21:49:33+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q20121203-2-sijfyf'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_10_1680x105020121203-2-1mtej9q20121203-2-sijfyf'
+2012-12-03T21:49:34+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs20121203-2-yxryjt'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs20121203-2-yxryjt'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs20121203-2-1wdakhz'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs20121203-2-1wdakhz'
+2012-12-03T21:49:34+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs20121203-2-1rgz80g'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_11_1680x105020121203-2-1vlfovs20121203-2-1rgz80g'
+2012-12-03T21:49:35+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah20121203-2-1tfzptt'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah20121203-2-1tfzptt'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:35+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah20121203-2-no8yci'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah20121203-2-no8yci'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: convert '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah20121203-2-1yap11d'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_GT_86_2013_12_1680x105020121203-2-1n179ah20121203-2-1yap11d'
+2012-12-03T21:49:36+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:36+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l020121203-2-14bzmvl'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l020121203-2-14bzmvl'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l020121203-2-mx7lsb'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l020121203-2-mx7lsb'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]'
+2012-12-03T21:49:37+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l0.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l020121203-2-162g4ry'
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_03_2560x160020121203-2-f625l020121203-2-162g4ry'
+2012-12-03T21:49:38+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg820121203-2-1mypfhj'
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg820121203-2-1mypfhj'
+2012-12-03T21:49:38+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg820121203-2-3ewlx1'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg820121203-2-3ewlx1'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]'
+2012-12-03T21:49:39+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg8.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg820121203-2-1xobwii'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_04_2560x160020121203-2-4b0pg820121203-2-1xobwii'
+2012-12-03T21:49:40+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd520121203-2-1uf2d18'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd520121203-2-1uf2d18'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:40+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd520121203-2-zho9xm'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd520121203-2-zho9xm'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd5.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd520121203-2-namcng'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_05_2560x160020121203-2-bevfd520121203-2-namcng'
+2012-12-03T21:49:41+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:41+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi920121203-2-rjlaac'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi920121203-2-rjlaac'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi920121203-2-koy1uz'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi920121203-2-koy1uz'
+2012-12-03T21:49:42+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi9.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi920121203-2-1tlse9k'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_06_2560x160020121203-2-4tgqi920121203-2-1tlse9k'
+2012-12-03T21:49:43+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww520121203-2-1lwgb6w'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww520121203-2-1lwgb6w'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:43+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww520121203-2-wjkce4'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww520121203-2-wjkce4'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww5.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww520121203-2-yho4bm'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_07_2560x160020121203-2-cruww520121203-2-yho4bm'
+2012-12-03T21:49:44+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:44+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:45+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt20121203-2-uqtl4q'
+2012-12-03T21:49:45+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt20121203-2-uqtl4q'
+2012-12-03T21:49:45+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:45+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:45+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:45+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt20121203-2-28acql'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt20121203-2-28acql'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt20121203-2-ggtcor'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_12_2560x160020121203-2-o6ymvt20121203-2-ggtcor'
+2012-12-03T21:49:46+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:46+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]' -auto-orient -resize "600x400>" '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk20121203-2-o4zd5m'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk20121203-2-o4zd5m'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]' -auto-orient -resize "240x160" '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk20121203-2-m0b8er'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk20121203-2-m0b8er'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: identify -format %wx%h '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: identify -format %m '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]'
+2012-12-03T21:49:47+00:00 app[web.1]: Command :: convert '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk.jpg[0]' -auto-orient -resize "120x80" '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk20121203-2-1gat1lt'
+2012-12-03T21:49:48+00:00 app[web.1]: Command :: file -b --mime '/tmp/Toyota_Scion_FR-S_2013_13_2560x160020121203-2-10guhvk20121203-2-1gat1lt'
+2012-12-03T21:49:48+00:00 app[web.1]: [paperclip] Saving attachments.
+2012-12-03T21:49:48+00:00 app[web.1]: Completed 200 OK in 47295ms (Views: 98.6ms | ActiveRecord: 585.0ms)
+2012-12-03T21:49:48+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-03 21:49:48 +0000
+2012-12-03T21:49:48+00:00 app[web.1]:   Rendered upload/upload_photos.html.erb within layouts/application (138.8ms)
+2012-12-03T21:49:48+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:49:48+00:00 app[web.1]: Completed 200 OK in 75ms (Views: 70.3ms | ActiveRecord: 2.1ms)
+2012-12-03T21:49:48+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (68.7ms)
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/012/thumb/Black_team.jpg?1354571345 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=6ms status=200 bytes=4234
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/013/thumb/Builders_league_united.jpg?1354571347 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=200 bytes=2765
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/011/thumb/1920x1080_2fix.jpg?1354571343 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=36ms status=200 bytes=6791
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/016/thumb/Kawasaki_Z1000_2010_27_1680x1050.jpg?1354571353 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=11ms status=200 bytes=4056
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/010/thumb/1680x1050_medic.jpg?1354571341 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=22ms status=200 bytes=4282
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/014/thumb/EngineerBluprints.jpg?1354571349 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=21ms status=200 bytes=4363
+2012-12-03T21:49:48+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/017/thumb/Kawasaki_Z1000_2010_32_1680x1050.jpg?1354571354 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=4ms service=8ms status=200 bytes=6161
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/019/thumb/Kawasaki_Z1000_2010_34_1680x1050.jpg?1354571357 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=200 bytes=4927
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/021/thumb/Kawasaki_Z1000_2010_36_1680x1050.jpg?1354571359 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=8ms status=200 bytes=5315
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/023/thumb/Kawasaki_Z1000_2010_41_1680x1050.jpg?1354571361 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=200 bytes=8458
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/018/thumb/Kawasaki_Z1000_2010_33_1680x1050.jpg?1354571356 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=7ms status=200 bytes=5561
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/022/thumb/Kawasaki_Z1000_2010_40_1680x1050.jpg?1354571360 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=200 bytes=5689
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/024/thumb/Kawasaki_Z1000_2010_45_1680x1050.jpg?1354571362 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=8ms status=200 bytes=5811
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/025/thumb/monkeynautics_wallpaper.jpg?1354571363 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=7ms status=200 bytes=2808
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/026/thumb/Reliable_excavation_demolition.jpg?1354571365 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=7ms status=200 bytes=3207
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/028/thumb/Toyota_GT_86_2013_03_1680x1050.jpg?1354571368 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=200 bytes=5152
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/027/thumb/Toyota_GT_86_2013_01_1680x1050.jpg?1354571367 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=8ms status=200 bytes=4618
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/031/thumb/Toyota_GT_86_2013_07_1680x1050.jpg?1354571371 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=7ms status=200 bytes=4606
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/029/thumb/Toyota_GT_86_2013_04_1680x1050.jpg?1354571369 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=200 bytes=5339
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/032/thumb/Toyota_GT_86_2013_10_1680x1050.jpg?1354571373 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=16ms status=200 bytes=5399
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/033/thumb/Toyota_GT_86_2013_11_1680x1050.jpg?1354571374 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=200 bytes=4329
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/036/thumb/Toyota_Scion_FR-S_2013_04_2560x1600.jpg?1354571378 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=200 bytes=3658
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/034/thumb/Toyota_GT_86_2013_12_1680x1050.jpg?1354571375 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=200 bytes=4406
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/037/thumb/Toyota_Scion_FR-S_2013_05_2560x1600.jpg?1354571380 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=200 bytes=4153
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/038/thumb/Toyota_Scion_FR-S_2013_06_2560x1600.jpg?1354571381 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=5ms status=200 bytes=5021
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/039/thumb/Toyota_Scion_FR-S_2013_07_2560x1600.jpg?1354571383 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=15ms status=200 bytes=5536
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/035/thumb/Toyota_Scion_FR-S_2013_03_2560x1600.jpg?1354571376 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=6ms service=12ms status=200 bytes=3668
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/040/thumb/Toyota_Scion_FR-S_2013_12_2560x1600.jpg?1354571384 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=3ms connect=3ms service=6ms status=200 bytes=4270
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/041/thumb/Toyota_Scion_FR-S_2013_13_2560x1600.jpg?1354571386 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=200 bytes=7115
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=4ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=4ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=4ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/thumb/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/005/thumb/US-wp4.jpg?1354571223 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/008/thumb/GB-wp1.jpg?1354571267 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=5ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=304 bytes=0
+2012-12-03T21:49:49+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/006/thumb/US-wp5.jpg?1354571228 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=304 bytes=0
+2012-12-03T21:49:59+00:00 app[web.1]:   Parameters: {"id"=>"28"}
+2012-12-03T21:49:59+00:00 app[web.1]: Started GET "/photos/28" for 163.231.6.67 at 2012-12-03 21:49:59 +0000
+2012-12-03T21:49:59+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:49:59+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (3.9ms)
+2012-12-03T21:49:59+00:00 heroku[router]: at=info method=GET path=/photos/28 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=66ms status=200 bytes=1811
+2012-12-03T21:49:59+00:00 app[web.1]: Completed 200 OK in 58ms (Views: 54.2ms | ActiveRecord: 2.6ms)
+2012-12-03T21:49:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/028/original/Toyota_GT_86_2013_03_1680x1050.jpg?1354571368 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=14ms status=200 bytes=213081
+2012-12-03T21:49:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/028/small/Toyota_GT_86_2013_03_1680x1050.jpg?1354571368 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=31ms status=200 bytes=14854
+2012-12-03T21:49:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/028/thumb/Toyota_GT_86_2013_03_1680x1050.jpg?1354571368 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=13ms service=7ms status=304 bytes=0
+2012-12-03T21:49:59+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/028/medium/Toyota_GT_86_2013_03_1680x1050.jpg?1354571368 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=3ms service=13ms status=200 bytes=65841
+2012-12-03T21:50:05+00:00 app[web.1]: Started GET "/photos" for 163.231.6.67 at 2012-12-03 21:50:05 +0000
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/photos host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=85ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 app[web.1]: Processing by PhotosController#index as HTML
+2012-12-03T21:50:05+00:00 app[web.1]:   Rendered photos/index.html.erb within layouts/application (69.5ms)
+2012-12-03T21:50:05+00:00 app[web.1]: Completed 200 OK in 76ms (Views: 71.0ms | ActiveRecord: 1.5ms)
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/001/thumb/Kawasaki_Z1000_2010_28_1680x1050.jpg?1354571028 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/005/thumb/US-wp4.jpg?1354571223 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=10ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/004/thumb/US-wp3.jpg?1354571218 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=12ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/003/thumb/US-wp2.jpg?1354571212 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=10ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/007/thumb/US-wp6.jpg?1354571231 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/006/thumb/US-wp5.jpg?1354571228 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/002/thumb/US-wp1.jpg?1354571203 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=3ms service=12ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/010/thumb/1680x1050_medic.jpg?1354571341 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=1ms connect=2ms service=5ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/012/thumb/Black_team.jpg?1354571345 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=4ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/009/thumb/GB-wp2.jpg?1354571268 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=3ms service=13ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/015/thumb/HeavyTaunt.jpg?1354571352 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=4ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/011/thumb/1920x1080_2fix.jpg?1354571343 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=9ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/016/thumb/Kawasaki_Z1000_2010_27_1680x1050.jpg?1354571353 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/019/thumb/Kawasaki_Z1000_2010_34_1680x1050.jpg?1354571357 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=5ms service=4ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/017/thumb/Kawasaki_Z1000_2010_32_1680x1050.jpg?1354571354 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/021/thumb/Kawasaki_Z1000_2010_36_1680x1050.jpg?1354571359 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/018/thumb/Kawasaki_Z1000_2010_33_1680x1050.jpg?1354571356 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=4ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/023/thumb/Kawasaki_Z1000_2010_41_1680x1050.jpg?1354571361 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/022/thumb/Kawasaki_Z1000_2010_40_1680x1050.jpg?1354571360 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=4ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/025/thumb/monkeynautics_wallpaper.jpg?1354571363 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=9ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/026/thumb/Reliable_excavation_demolition.jpg?1354571365 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=10ms status=304 bytes=0
+2012-12-03T21:50:05+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/024/thumb/Kawasaki_Z1000_2010_45_1680x1050.jpg?1354571362 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/029/thumb/Toyota_GT_86_2013_04_1680x1050.jpg?1354571369 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=4ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/028/thumb/Toyota_GT_86_2013_03_1680x1050.jpg?1354571368 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=5ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/030/thumb/Toyota_GT_86_2013_05_1680x1050.jpg?1354571370 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=11ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/031/thumb/Toyota_GT_86_2013_07_1680x1050.jpg?1354571371 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=4ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/032/thumb/Toyota_GT_86_2013_10_1680x1050.jpg?1354571373 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=7ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/033/thumb/Toyota_GT_86_2013_11_1680x1050.jpg?1354571374 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/035/thumb/Toyota_Scion_FR-S_2013_03_2560x1600.jpg?1354571376 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=4ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/036/thumb/Toyota_Scion_FR-S_2013_04_2560x1600.jpg?1354571378 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=6ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/038/thumb/Toyota_Scion_FR-S_2013_06_2560x1600.jpg?1354571381 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/039/thumb/Toyota_Scion_FR-S_2013_07_2560x1600.jpg?1354571383 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=4ms service=11ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/037/thumb/Toyota_Scion_FR-S_2013_05_2560x1600.jpg?1354571380 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=5ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/034/thumb/Toyota_GT_86_2013_12_1680x1050.jpg?1354571375 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=6ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/040/thumb/Toyota_Scion_FR-S_2013_12_2560x1600.jpg?1354571384 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=0ms service=6ms status=304 bytes=0
+2012-12-03T21:50:06+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/041/thumb/Toyota_Scion_FR-S_2013_13_2560x1600.jpg?1354571386 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=4ms connect=3ms service=7ms status=304 bytes=0
+2012-12-03T21:50:12+00:00 app[web.1]: Processing by PhotosController#show as HTML
+2012-12-03T21:50:12+00:00 app[web.1]:   Parameters: {"id"=>"23"}
+2012-12-03T21:50:12+00:00 app[web.1]: Completed 200 OK in 7ms (Views: 4.8ms | ActiveRecord: 1.1ms)
+2012-12-03T21:50:12+00:00 app[web.1]: Started GET "/photos/23" for 163.231.6.67 at 2012-12-03 21:50:12 +0000
+2012-12-03T21:50:12+00:00 app[web.1]:   Rendered photos/show.html.erb within layouts/application (3.5ms)
+2012-12-03T21:50:12+00:00 heroku[router]: at=info method=GET path=/photos/23 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=21ms status=200 bytes=1829
+2012-12-03T21:50:13+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/023/medium/Kawasaki_Z1000_2010_41_1680x1050.jpg?1354571361 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=1ms service=30ms status=200 bytes=101557
+2012-12-03T21:50:13+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/023/small/Kawasaki_Z1000_2010_41_1680x1050.jpg?1354571361 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=11ms service=9ms status=200 bytes=25465
+2012-12-03T21:50:13+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/023/original/Kawasaki_Z1000_2010_41_1680x1050.jpg?1354571361 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=2ms service=26ms status=200 bytes=286813
+2012-12-03T21:50:13+00:00 heroku[router]: at=info method=GET path=/system/photos/images/000/000/023/thumb/Kawasaki_Z1000_2010_41_1680x1050.jpg?1354571361 host=salty-anchorage-6118.herokuapp.com fwd=163.231.6.67 dyno=web.1 queue=0 wait=0ms connect=11ms service=5ms status=304 bytes=0
