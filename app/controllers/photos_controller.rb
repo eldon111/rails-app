@@ -48,9 +48,10 @@ class PhotosController < ApplicationController
 
     if (!@photo)
       @photo = Photo.new(params[:photo])
-      @photo.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
-      @photo.save
     end
+
+    @photo.taken_at = Date.strptime(params[:taken_at], "%Y %b %d")
+    @photo.save
     
     redirect_to photos_url
 
